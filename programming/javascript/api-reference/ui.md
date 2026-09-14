@@ -20,7 +20,6 @@ permalink: /programming/javascript/api-reference/ui.html
 | [convertToContainCoordinates](#convertToClientCoordinates)            | Converts coordinates from the `fit: cover` to `fit: contain` mode.                                  |
 | [setCameraView](#setCameraView)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
 | [getCameraView](#getCameraView)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
-| [getVideoEl](#getVideoEl)                                             | Retrieves the HTMLVideoElement used by the `CameraEnhancer` for displaying the camera feed.         |
 
 ## convertToScanRegionCoordinates
 
@@ -187,7 +186,7 @@ cameraView.getVisibleRegionOfVideo();
 
 [CameraView](cameraview.md)
 
-## getVideoEl
+<!-- ## getVideoEl
 
 Retrieves the HTMLVideoElement used by the `CameraEnhancer` for displaying the camera feed.
 
@@ -209,4 +208,4 @@ The `HTMLVideoElement` that is being used to display the camera's video feed.
 
 ```javascript
 let videoElement = cameraEnhancer.getVideoEl();
-```
+``` -->
