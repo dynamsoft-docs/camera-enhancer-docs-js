@@ -57,7 +57,9 @@ permalink: /programming/javascript/api-reference/camera-control.html
 | [setExposureCompensation](#setExposureCompensation) | Sets the exposure compensation of the camera's video feed.                      |
 | [setFocus](#setFocus)                               | Sets the focus mode of the camera.                                              |
 | [setFrameRate](#setFrameRate)                       | Sets the frame rate of the camera's video stream.                               |
+| [setTorchMode](#settorchmode)                       | Sets the camera's torch mode to on, off, or automatic.                          |
 | [setZoom](#setZoom)                                 | Sets the zoom level of the camera.                                              |
+| [turnAutoTorch](#turnautotorch)                     | Enables automatic torch control based on image brightness.                     |
 | [turnOffTorch](#turnOffTorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
 | [turnOnTorch](#turnOnTorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
 
@@ -1086,6 +1088,38 @@ await cameraEnhancer.setFrameRate(10);
 
 [getCapabilities](#getcapabilities)
 
+## setTorchMode
+
+Sets the camera's torch (flashlight) mode. You can set the mode before or after opening the camera, but the torch can only light up while the camera is on.
+
+```typescript
+setTorchMode(mode: 'on' | 'off' | 'auto'): Promise<void>;
+```
+
+**Parameters**
+
+`mode`: The desired torch mode:
+
+- `'on'`: Turns the torch on.
+- `'off'`: Turns the torch off.
+- `'auto'`: Monitors image brightness and turns on the torch when the image is too dark.
+
+**Return value**
+
+A promise that resolves without a value.
+
+**Remarks**
+
+Added in CaptureVisionBundle version 3.6.6000 & BarcodeReaderBundle version 11.6.6000.
+
+For best results, wait about two seconds after opening the camera before setting the mode to `'auto'`, so the camera has time to produce usable frames.
+
+Due to a browser limitation, you cannot turn off the torch while the camera is paused. Close the camera instead.
+
+**See also**
+
+[turnAutoTorch](#turnautotorch)
+
 ## setZoom
 
 Sets the zoom level of the camera.
@@ -1120,6 +1154,32 @@ cameraEnhancer.setZoom({
 **See also**
 
 [getCapabilities](#getcapabilities)
+
+## turnAutoTorch
+
+Enables automatic torch control. The camera monitors image brightness and turns on the torch when the image is too dark.
+
+```typescript
+turnAutoTorch(): void;
+```
+
+**Parameters**
+
+None.
+
+**Return value**
+
+None.
+
+**Remarks**
+
+Added in CaptureVisionBundle version 3.6.6000 & BarcodeReaderBundle version 11.6.6000.
+
+For best results, wait about two seconds after opening the camera before calling this method.
+
+**See also**
+
+[setTorchMode](#settorchmode)
 
 ## turnOffTorch
 

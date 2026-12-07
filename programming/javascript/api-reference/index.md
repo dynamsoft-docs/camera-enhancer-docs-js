@@ -67,7 +67,9 @@ breadcrumbText: API Reference
 | [setExposureCompensation](./camera-control.md#setExposureCompensation) | Sets the exposure compensation of the camera's video feed.                      |
 | [setFocus](./camera-control.md#setFocus)                               | Sets the focus mode of the camera.                                              |
 | [setFrameRate](./camera-control.md#setFrameRate)                       | Sets the frame rate of the camera's video stream.                               |
+| [setTorchMode](./camera-control.md#settorchmode)                       | Sets the camera's torch mode to on, off, or automatic.                          |
 | [setZoom](./camera-control.md#setZoom)                                 | Sets the zoom level of the camera.                                              |
+| [turnAutoTorch](./camera-control.md#turnautotorch)                     | Enables automatic torch control based on image brightness.                     |
 | [turnOffTorch](./camera-control.md#turnOffTorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
 | [turnOnTorch](./camera-control.md#turnOnTorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
 
