@@ -128,7 +128,7 @@ cameraEnhancer.getBufferOverflowProtectionMode();
 
 **See also**
 
-[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/buffer-overflow-protection-mode.html?lang=js)
+[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-buffer-overflow-protection-mode.html?lang=js)
 -->
 
 ## getColourChannelUsageType
@@ -154,7 +154,7 @@ cameraEnhancer.getColourChannelUsageType();
 
 **See also**
 
-[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/colour-channel-usage-type.html?lang=js)
+[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-colour-channel-usage-type.html?lang=js)
 
 ## getImage
 
@@ -403,7 +403,7 @@ cameraEnhancer.setBufferOverflowProtectionMode(Dynamsoft.Core.EnumBufferOverflow
 
 **See also**
 
-[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/buffer-overflow-protection-mode.html?lang=js)
+[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-buffer-overflow-protection-mode.html?lang=js)
 -->
 
 ## setColourChannelUsageType
@@ -430,7 +430,7 @@ cameraEnhancer.setColourChannelUsageType(Dynamsoft.Core.EnumColourChannelUsageTy
 
 **See also**
 
-[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/colour-channel-usage-type.html?lang=js)
+[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-colour-channel-usage-type.html?lang=js)
 
 <!--
 ## setErrorListener
@@ -582,7 +582,7 @@ document.body.appendChild(image.toCanvas());
 
 **See also**
 
-[EnumImagePixelFormat](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/image-pixel-format.html?lang=js)
+[EnumImagePixelFormat](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-image-pixel-format.html?lang=js)
 
 ## setScanRegion
 
