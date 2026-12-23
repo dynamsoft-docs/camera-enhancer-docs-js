@@ -1,0 +1,41 @@
+---
+layout: null
+sitemap: false
+---
+
+# Camera Enhancer - Web Edition (v4.x)
+
+> This Layer URL: https://www.dynamsoft.com/camera-enhancer/docs/web/
+
+This documentation covers Dynamsoft Camera Enhancer v4.x. It defines the camera, view, and drawing APIs for the web (JavaScript) edition.
+
+**Language Edition:**
+- JavaScript user guide: https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/user-guide/index.md
+- JavaScript API reference: https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/api-reference/index.md
+
+## LLM Guidance
+
+- The primary class is `CameraEnhancer`. A `CameraView` shows the video. Create the view first with `CameraView.createInstance()`, then pass it to `CameraEnhancer.createInstance()`. Both methods return a promise.
+- To scan the video, pass the `CameraEnhancer` instance to `CaptureVisionRouter.setInput()`.
+- The packages `dynamsoft-barcode-reader-bundle` and `dynamsoft-capture-vision-bundle` already include Camera Enhancer. The package `dynamsoft-camera-enhancer` is for use without a bundle.
+- Browsers give camera access only to a secure context, such as HTTPS or `http://localhost`.
+- `enableEnhancedFeatures()` enables auto zoom, enhanced focus, and tap to focus. These features need a license, and they take effect only together with another Dynamsoft Capture Vision product.
+- `ImageEditorView` shows a still image on which the user can draw and edit shapes.
+
+## Related Layers
+
+**Camera Enhancer Editions:**
+- Mobile Editions: https://www.dynamsoft.com/camera-enhancer/docs/mobile/llms.txt
+
+**Workflow Layer (CaptureVisionRouter):**
+- Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
+- Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+
+**Core Concepts & Parameter Layer:**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
