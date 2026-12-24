@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Interface DrawingLayer - Dynamsoft Camera Enhancer JavaScript API
-description: "Understand the DrawingLayer interface in Dynamsoft Camera Enhancer JavaScript API and learn how it supports capture, camera, or result workflows for modern web."
+title: Class DrawingLayer - Dynamsoft Camera Enhancer JavaScript API
+description: "Understand the DrawingLayer class in Dynamsoft Camera Enhancer JavaScript API and learn how it supports capture, camera, or result workflows for modern web."
 keywords: DrawingLayer, CameraEnhancer, api reference, javascript, js
 needAutoGenerateSidebar: false
 noTitleIndex: true
@@ -21,6 +21,7 @@ permalink: /programming/javascript/api-reference/drawinglayer.html
 | [removeDrawingItems()](#removedrawingitems) | Removes specified `DrawingItem` objects from the layer.                                               |
 | [setDrawingItems()](#setdrawingitems)       | Sets the layer's `DrawingItem` objects, replacing any existing items.                                 |
 | [getDrawingItems()](#getdrawingitems)       | Retrieves `DrawingItem` objects from the layer, optionally filtered by a custom function.             |
+| [getSelectedDrawingItems()](#getselecteddrawingitems) | Returns the selected `DrawingItem` objects of the layer.                                     |
 | [hasDrawingItem()](#hasdrawingitem)         | Checks if a specific `DrawingItem` exists within the layer.                                           |
 | [clearDrawingItems()](#cleardrawingitems)   | Clears all `DrawingItem` objects from the layer.                                                      |
 | [onSelectionChanged()](#onselectionchanged) | Event triggered whenever there is a change in which `DrawingItem` objects are selected or deselected. |
@@ -378,6 +379,28 @@ let rectDrawingItems = drawingLayer.getDrawingItems(drawingItem => drawingItem.m
 **See also**
 
 [DrawingItem](./drawingitem.md)
+
+## getSelectedDrawingItems
+
+Returns the selected `DrawingItem` objects of the layer.
+
+```typescript
+getSelectedDrawingItems(): Array<DrawingItem>;
+```
+
+**Parameters**
+
+None.
+
+**Return Value**
+
+An array of `DrawingItem` objects.
+
+**Code Snippet**
+
+```javascript
+let selectedItems = drawingLayer.getSelectedDrawingItems();
+```
 
 ## hasDrawingItem
 

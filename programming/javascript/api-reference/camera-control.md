@@ -51,6 +51,7 @@ permalink: /programming/javascript/api-reference/camera-control.html
 | [getFocusSettings](#getFocusSettings)               | Retrieves the current focus settings of the camera.                             |
 | [getFrameRate](#getFrameRate)                       | Retrieves the current frame rate of the camera's video stream.                  |
 | [getZoomSettings](#getZoomSettings)                 | Retrieves the current zoom settings of the camera.                              |
+| [isTorchOn](#istorchon)                             | Indicates whether the camera's torch (flashlight) is on.                        |
 | [resetZoom](#resetZoom)                             | Resets the zoom level of the camera to its default value.                       |
 | [setAutoZoomRange](#setAutoZoomRange)               | Sets the auto zoom range for the camera.                                        |
 | [setColorTemperature](#setColorTemperature)         | Sets the color temperature of the camera's video feed.                          |
@@ -874,6 +875,22 @@ An object containing the current zoom settings. At present, it contains only the
 
 ```javascript
 console.log(cameraEnhancer.getZoomSettings().factor);
+```
+
+## isTorchOn
+
+Indicates whether the camera's torch (flashlight) is on.
+
+```typescript
+readonly isTorchOn: boolean | undefined;
+```
+
+The value is `true` after a successful [turnOnTorch()](#turnontorch) call and `false` after a [turnOffTorch()](#turnofftorch) call. It is `undefined` when the state is unknown, for example right after the `CameraEnhancer` instance is created.
+
+**Code Snippet**
+
+```javascript
+console.log(cameraEnhancer.isTorchOn);
 ```
 
 ## resetZoom

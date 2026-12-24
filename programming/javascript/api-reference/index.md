@@ -61,6 +61,7 @@ breadcrumbText: API Reference
 | [getFocusSettings](./camera-control.md#getFocusSettings)               | Retrieves the current focus settings of the camera.                             |
 | [getFrameRate](./camera-control.md#getFrameRate)                       | Retrieves the current frame rate of the camera's video stream.                  |
 | [getZoomSettings](./camera-control.md#getZoomSettings)                 | Retrieves the current zoom settings of the camera.                              |
+| [isTorchOn](./camera-control.md#istorchon)                             | Indicates whether the camera's torch (flashlight) is on.                        |
 | [resetZoom](./camera-control.md#resetZoom)                             | Resets the zoom level of the camera to its default value.                       |
 | [setAutoZoomRange](./camera-control.md#setAutoZoomRange)               | Sets the auto zoom range for the camera.                                        |
 | [setColorTemperature](./camera-control.md#setColorTemperature)         | Sets the color temperature of the camera's video feed.                          |
@@ -141,6 +142,8 @@ breadcrumbText: API Reference
 | [setTipVisible](./cameraview.md#setTipVisible)                                 | Controls the visibility of the tip message box on the screen.                               |
 | [isTipVisible](./cameraview.md#isTipVisible)                                   | Checks whether the tip message box is currently visible.                                    |
 | [updateTipMessage](./cameraview.md#updateTipMessage)                           | Updates the message displayed in the tip message box.                                       |
+| [setPowerByMessageVisible](./cameraview.md#setPowerByMessageVisible)           | Sets the visibility of the `Powered by Dynamsoft` message.                                  |
+| [isPowerByMessageVisible](./cameraview.md#isPowerByMessageVisible)             | Checks if the `Powered by Dynamsoft` message is currently visible.                          |
              
 ### Class ImageEditorView
 
@@ -158,7 +161,7 @@ breadcrumbText: API Reference
 | [getAllDrawingLayers](./imageeditorview.md#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.            |
 | [clearUserDefinedDrawingLayers](./imageeditorview.md#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                                  |
 | [deleteUserDefinedDrawingLayer](./imageeditorview.md#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object specified by its unique identifier (ID).            |
-| [getSelectedDrawingItems](./imageeditorview.md#getSelectedDrawingItems)             | Asynchronously returns an array of all selected DrawingItem instances across different layers.   |
+| [getSelectedDrawingItems](./imageeditorview.md#getSelectedDrawingItems)             | Returns an array of all selected DrawingItem instances across different layers.   |
 
 ## Auxiliary Classes
 
@@ -245,9 +248,13 @@ Child classes based on `DrawingItem`
 | [removeDrawingItems()](./drawinglayer.md#removedrawingitems) | Removes specified `DrawingItem` objects from the layer.                                   |
 | [setDrawingItems()](./drawinglayer.md#setdrawingitems)       | Sets the layer's `DrawingItem` objects, replacing any existing items.                     |
 | [getDrawingItems()](./drawinglayer.md#getdrawingitems)       | Retrieves `DrawingItem` objects from the layer, optionally filtered by a custom function. |
+| [getSelectedDrawingItems()](./drawinglayer.md#getselecteddrawingitems) | Returns the selected `DrawingItem` objects of the layer.                                  |
 | [hasDrawingItem()](./drawinglayer.md#hasDrawingItem)         | Checks if a specific `DrawingItem` exists within the layer.                               |
 | [clearDrawingItems()](./drawinglayer.md#cleardrawingitems)   | Clears all `DrawingItem` objects from the layer.                                          |
 | [renderAll()](./drawinglayer.md#renderall)                   | Forces a re-render of all `DrawingItem` objects on the layer.                             |
+| [onSelectionChanged()](./drawinglayer.md#onselectionchanged) | Event triggered when `DrawingItem` objects are selected or deselected.                    |
+| [setMode()](./drawinglayer.md#setmode)                       | Changes the mode of the layer.                                                            |
+| [getMode()](./drawinglayer.md#getmode)                       | Returns the current mode.                                                                 |
 
 ### DrawingStyleManager
 
@@ -278,6 +285,7 @@ Child classes based on `DrawingItem`
 * [Resolution](interface/resolution.md)
 * [TipConfig](interface/tipconfig.md)
 * [VideoDevice](interface/videodevice.md)
+* [VideoDeviceInfo](interface/videodeviceinfo.md)
 * [VideoFrameTag](interface/videoframetag.md)
 
 ## Enumerations
