@@ -24,7 +24,10 @@ This documentation covers Dynamsoft Camera Enhancer v4.x. It defines the camera,
 
 ## Related Layers
 
-**Camera Enhancer Editions:**
+**Camera Enhancer Shared Concepts:**
+- Core Concepts: https://www.dynamsoft.com/camera-enhancer/docs/core/llms.txt
+
+**Other Camera Enhancer Editions:**
 - Mobile Editions: https://www.dynamsoft.com/camera-enhancer/docs/mobile/llms.txt
 
 **Workflow Layer (CaptureVisionRouter):**
