@@ -170,7 +170,7 @@ Dynamsoft.DCE.DrawingStyleManager.updateDrawingStyle(Dynamsoft.DCE.DrawingStyleM
 
 Dynamsoft Camera Enhancer includes a set of predefined `DrawingStyle` objects specifically designed for use with Dynamsoft products.
 
-For more details, check out [Built-in DrawingStyles](./interface/drawingstyle.md#built-in-drawingstyles)
+For more details, check out [Predefined DrawingStyles](./interface/drawingstyle.md#predefined-drawingstyles)
 
 > DDN: Dynamsoft Document Normalizer
 > DBR: Dynamsoft Barcode Reader

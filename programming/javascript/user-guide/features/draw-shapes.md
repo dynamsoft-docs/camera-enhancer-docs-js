@@ -54,7 +54,7 @@ function drawShapes(){
 
 ## Define DrawingItems
 
-An `DrawingItem` is the basic shape that can be drawn. The SDK classify **DrawingItems** in different types: [`LineDrawingItem`](../../api-reference/drawingitem.md#linedrawingItem), [`RectDrawingItem`](../../api-reference/drawingitem.md#rectdrawingitem), [`QuadDrawingItem`](../../api-reference/drawingitem.md#quaddrawingitem), [`TextDrawingItem`](../../api-reference/drawingitem.md#textdrawingitem), and [`ImageDrawingItem`](../../api-reference/drawingitem.md#imagedrawingitem). The SDK also allow multiple items to be joined together and form the type called [`GroupDrawingItem`](../../api-reference/drawingitem.md#groupdrawingitem).
+A `DrawingItem` is the basic shape that can be drawn. The SDK classifies **DrawingItems** into different types: [`LineDrawingItem`](../../api-reference/linedrawingitem.md#linedrawingitem), [`RectDrawingItem`](../../api-reference/rectdrawingitem.md#rectdrawingitem), [`QuadDrawingItem`](../../api-reference/quaddrawingitem.md#quaddrawingitem), [`TextDrawingItem`](../../api-reference/textdrawingitem.md#textdrawingitem), and [`ImageDrawingItem`](../../api-reference/imagedrawingitem.md#imagedrawingitem). The SDK also allows multiple items to be joined together and form the type called [`GroupDrawingItem`](../../api-reference/drawingitem.md).
 
 The following code shows how to define these types of **DrawingItems**:
 

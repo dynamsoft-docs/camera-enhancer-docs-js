@@ -20,6 +20,6 @@ permalink: /programming/index.html
 
 ## Release Notes
 
-* [Version 4.x](./javascript/release-note/release-notes-4.x.html)
-* [Version 3.x](./javascript/release-note/release-notes-3.x.html)
-* [Version 2.x](./javascript/release-note/release-notes-2.x.html)
+* [Version 4.x]({{ site.js-rn }}release-notes-4.x.html)
+* [Version 3.x]({{ site.js-rn }}release-notes-3.x.html)
+* [Version 2.x]({{ site.js-rn }}release-notes-2.x.html)

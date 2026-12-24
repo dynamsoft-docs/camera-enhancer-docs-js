@@ -13,6 +13,6 @@ permalink: /programming/javascript/api-reference/enum/index.html
 
 Dynamsoft Camera Enhancer JavaScript SDK has the following Enumerations.
 
-* [EnumDrawingItemMediaType](enumdrawingitemmediatype)
-* [EnumDrawingItemState](enumdrawingitemstate)
+* [EnumDrawingItemMediaType](enumdrawingitemmediatype.md)
+* [EnumDrawingItemState](enumdrawingitemstate.md)
 * [EnumEnhancedFeatures](enumenhancedfeatures.md)

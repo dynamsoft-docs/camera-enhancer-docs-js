@@ -22,4 +22,4 @@ Dynamsoft Camera Enhancer JavaScript SDK has the following interfaces.
 * [Resolution](./resolution.md)
 * [TipConfig](./tipconfig.md)
 * [VideoDevice](./videodevice.md)
-* [VideoFrameTag](.videoframetag.md)
+* [VideoFrameTag](./videoframetag.md)

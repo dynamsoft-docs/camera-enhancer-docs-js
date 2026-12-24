@@ -97,7 +97,7 @@ breadcrumbText: API Reference
 | [convertToPageCoordinates](./ui.md#convertToPageCoordinates)                 | Converts coordinates from the video's coordinate system to coordinates relative to the whole page.  |
 | [convertToClientCoordinates](./ui.md#convertToClientCoordinates)             | Converts coordinates from the video's coordinate system to coordinates relative to the viewport.    |
 | [convertToScanRegionCoordinates](./ui.md#convertToScanRegionCoordinates)     | Converts coordinates from the video's coordinate system to coordinates relative to the scan region. |
-| [convertToContainCoordinates](./ui.md#convertToClientCoordinates)            | Converts coordinates from the `fit: cover` to `fit: contain` mode.                                  |
+| [convertToContainCoordinates](./ui.md#converttocontaincoordinates)         | Converts coordinates from the `fit: cover` to `fit: contain` mode.                                  |
 | [setCameraView](./ui.md#setCameraView)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
 | [getCameraView](./ui.md#getCameraView)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
 
@@ -192,46 +192,46 @@ Child classes based on `DrawingItem`
 
 | Name                                                                  | Description                                                                        |
 | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| `constructor` [ImageDrawingItem()](./drawingitem.md#imagedrawingitem) | Constructor for the class.                                                         |
-| [maintainAspectRatio](./drawingitem.md#maintainaspectratio)           | Determines whether the image's aspect ratio should be maintained when it is drawn. |
-| [getImage()](./drawingitem.md#getimage)                               | Retrieves the current image being used for drawing.                                |
-| [setImage()](./drawingitem.md#setimage)                               | Sets the image to be used for drawing.                                             |
-| [getImageRect()](./drawingitem.md#getimagerect)                       | Returns the rectangle area within which the image is drawn.                        |
-| [setImageRect()](./drawingitem.md#setimagerect)                       | Sets the rectangle area within which the image should be drawn.                    |
+| `constructor` [ImageDrawingItem()](./imagedrawingitem.md#imagedrawingitem) | Constructor for the class.                                                         |
+| [maintainAspectRatio](./imagedrawingitem.md#maintainaspectratio)           | Determines whether the image's aspect ratio should be maintained when it is drawn. |
+| [getImage()](./imagedrawingitem.md#getimage)                               | Retrieves the current image being used for drawing.                                |
+| [setImage()](./imagedrawingitem.md#setimage)                               | Sets the image to be used for drawing.                                             |
+| [getImageRect()](./imagedrawingitem.md#getimagerect)                       | Returns the rectangle area within which the image is drawn.                        |
+| [setImageRect()](./imagedrawingitem.md#setimagerect)                       | Sets the rectangle area within which the image should be drawn.                    |
 
 #### LineDrawingItem
 
 | Name                                                                | Description                                        |
 | ------------------------------------------------------------------- | -------------------------------------------------- |
-| `constructor` [LineDrawingItem()](./drawingitem.md#linedrawingitem) | Constructor for the class.                         |
-| [getLine()](./drawingitem.md#getline)                               | Retrieves the current line being used for drawing. |
-| [setLine()](./drawingitem.md#setline)                               | Sets the line to be used for drawing.              |
+| `constructor` [LineDrawingItem()](./linedrawingitem.md#linedrawingitem) | Constructor for the class.                         |
+| [getLine()](./linedrawingitem.md#getline)                               | Retrieves the current line being used for drawing. |
+| [setLine()](./linedrawingitem.md#setline)                               | Sets the line to be used for drawing.              |
 
 #### QuadDrawingItem
 
 | Name                                                                | Description                                                 |
 | ------------------------------------------------------------------- | ----------------------------------------------------------- |
-| `constructor` [QuadDrawingItem()](./drawingitem.md#quaddrawingitem) | Constructor for the class.                                  |
-| [getQuad()](./drawingitem.md#getquad)                               | Retrieves the current quadrilateral being used for drawing. |
-| [setQuad()](./drawingitem.md#setquad)                               | Sets the quadrilateral to be used for drawing.              |
+| `constructor` [QuadDrawingItem()](./quaddrawingitem.md#quaddrawingitem) | Constructor for the class.                                  |
+| [getQuad()](./quaddrawingitem.md#getquad)                               | Retrieves the current quadrilateral being used for drawing. |
+| [setQuad()](./quaddrawingitem.md#setquad)                               | Sets the quadrilateral to be used for drawing.              |
 
 #### RectDrawingItem
 
 | Name                                                                | Description                                             |
 | ------------------------------------------------------------------- | ------------------------------------------------------- |
-| `constructor` [RectDrawingItem()](./drawingitem.md#rectdrawingitem) | Constructor for the class.                              |
-| [getRect()](./drawingitem.md#getrect)                               | Retrieves the current rectangle being used for drawing. |
-| [setRect()](./drawingitem.md#setrect)                               | Sets the rectangle to be used for drawing.              |
+| `constructor` [RectDrawingItem()](./rectdrawingitem.md#rectdrawingitem) | Constructor for the class.                              |
+| [getRect()](./rectdrawingitem.md#getrect)                               | Retrieves the current rectangle being used for drawing. |
+| [setRect()](./rectdrawingitem.md#setrect)                               | Sets the rectangle to be used for drawing.              |
 
 #### TextDrawingItem
 
 | Name                                                                | Description                                                    |
 | ------------------------------------------------------------------- | -------------------------------------------------------------- |
-| `constructor` [TextDrawingItem()](./drawingitem.md#textdrawingitem) | Constructor for the class.                                     |
-| [getText()](./drawingitem.md#gettext)                               | Retrieves the current text being used for drawing.             |
-| [setText()](./drawingitem.md#settext)                               | Sets the text to be used for drawing.                          |
-| [getTextRect()](./drawingitem.md#gettextrect)                       | Returns the rectangle area within which the text is drawn.     |
-| [setTextRect()](./drawingitem.md#settextrect)                       | Sets the rectangle area within which the text should be drawn. |
+| `constructor` [TextDrawingItem()](./textdrawingitem.md#textdrawingitem) | Constructor for the class.                                     |
+| [getText()](./textdrawingitem.md#gettext)                               | Retrieves the current text being used for drawing.             |
+| [setText()](./textdrawingitem.md#settext)                               | Sets the text to be used for drawing.                          |
+| [getTextRect()](./textdrawingitem.md#gettextrect)                       | Returns the rectangle area within which the text is drawn.     |
+| [setTextRect()](./textdrawingitem.md#settextrect)                       | Sets the rectangle area within which the text should be drawn. |
 
 ### DrawingLayer
 
@@ -255,7 +255,7 @@ Child classes based on `DrawingItem`
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- |
 | `static` [createDrawingStyle()](drawingstylemanager.md#createdrawingstyle) | Generates a new `DrawingStyle` object, providing its unique ID. |
 | `static` [getDrawingStyle()](drawingstylemanager.md#getdrawingstyle)       | Retrieves a specific `DrawingStyle` object using its ID.        |
-| `static` [getDrawingStyles()](drawingstylemanager.md#getdrawingstyles)     | Fetches a collection of all available `DrawingStyle` objects.   |
+| `static` [getAllDrawingStyles()](drawingstylemanager.md#getalldrawingstyles) | Fetches a collection of all available `DrawingStyle` objects.   |
 | `static` [updateDrawingStyle()](drawingstylemanager.md#updatedrawingstyle) | Modifies an identified `DrawingStyle` object by its ID.         |
 
 ### Feedback

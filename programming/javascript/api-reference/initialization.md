@@ -81,7 +81,7 @@ Dynamsoft.DCE.CameraEnhancer.defaultUIElementURL = "https://cdn.jsdelivr.net/npm
 
 ## getUIElement
 
-Returns the HTML element that is used by the [CameraEnhancer](#CameraEnhancer) instance.
+Returns the HTML element that is used by the [CameraEnhancer](./index.md) instance.
 
 > In 2.3.2 or earlier, you could call getUIElement() right after creating an instance of CameraEnhancer and it would return the default HTML element. In 3.0.0 or later, you should call getUIElement() after calling setUIElement() or calling open(). Otherwise, it will return undefined.
 
@@ -95,7 +95,7 @@ None.
 
 **Return value**
 
-The HTML element used as the UI by the [CameraEnhancer](#CameraEnhancer) instance.
+The HTML element used as the UI by the [CameraEnhancer](./index.md) instance.
 
 **Code Snippet**
 
@@ -113,7 +113,7 @@ The HTML element used as the UI by the [CameraEnhancer](#CameraEnhancer) instanc
 
 ## setUIElement
 
-Specifies an HTML element for the [CameraEnhancer](#CameraEnhancer) instance to use as its UI. The structure inside the element determines the appearance of the UI.
+Specifies an HTML element for the [CameraEnhancer](./index.md) instance to use as its UI. The structure inside the element determines the appearance of the UI.
 
 ```typescript
 setUIElement(elementOrURL: HTMLElement | string): Promise<void>;
