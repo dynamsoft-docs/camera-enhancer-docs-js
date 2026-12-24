@@ -106,8 +106,8 @@ None.
 
 ```javascript
 let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance();
-let cameraChanged = playCallBackInfo => {
-    console.log(playCallBackInfo.deviceId);
+let cameraChanged = (deviceId, previousDeviceId) => {
+    console.log(deviceId);
     cameraEnhancer.off("cameraChange", cameraChanged);
 }
 cameraEnhancer.on("cameraChange", cameraChanged);
