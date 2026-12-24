@@ -305,6 +305,7 @@ Once you have downloaded the SDK, you can locate the "dist" directory and copy i
 Now that the SDK is hosted on your server, you can add it accordingly.
 
 ```html
+<script src="https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-core/dist/core.js"></script>
 <script src="https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-camera-enhancer/dist/dce.js"></script>
 ```
 

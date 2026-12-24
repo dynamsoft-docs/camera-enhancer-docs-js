@@ -20,6 +20,7 @@ We will start with the following code which defines a page that has a CameraEnha
 <html lang="en">
 <head>
     <title>DCEJS - Draw Shapes</title>
+    <script src="https://cdn.jsdelivr.net/npm/dynamsoft-core/dist/core.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dynamsoft-camera-enhancer/dist/dce.js"></script>
 </head>
 <body style="width:80vw; height:600px; margin: 0 auto">
@@ -106,8 +107,8 @@ All new **DrawingLayer** objects come with the same predefined style definition
 {
   id:4,
   fillStyle: "rgba(245, 236, 73, 0.3)",
-  fontFamily: "sans-serif",
-  fontSize: 10,
+  fontFamily: "consolas",
+  fontSize: 40,
   lineWidth: 2,
   paintMode: "stroke",
   strokeStyle: "rgba(245, 236, 73, 1)"
