@@ -16,53 +16,53 @@ permalink: /programming/javascript/api-reference/camera-control.html
 
 | Name                                                | Description                                                                                                                    |
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| [cameraOpenTimeout](#cameraOpenTimeout)             | Specifies the timeout in milliseconds for opening the camera.                                                                  |
+| [cameraOpenTimeout](#cameraopentimeout)             | Specifies the timeout in milliseconds for opening the camera.                                                                  |
 | [close](#close)                                     | Closes the currently active camera and stops the video stream.                                                                 |
-| [getAllCameras](#getAllCameras)                     | Retrieves a list of all available video input devices (cameras) on the current device.                                         |
-| [getAvailableResolutions](#getAvailableResolutions) | Retrieves a list of available resolutions supported by the currently selected camera.                                          |
-| [getCameraState](#getCameraState)                   | Retrieves the current state of the camera.                                                                                     |
-| [getResolution](#getResolution)                     | Gets the current resolution of the video stream.                                                                               |
-| [getSelectedCamera](#getSelectedCamera)             | Returns the currently selected camera device.                                                                                  |
-| [getVideoSettings](#getVideoSettings)               | Retrieves the current video settings applied to the camera stream.                                                             |
-| [ifSaveLastUsedCamera](#ifSaveLastUsedCamera)       | Determines whether the last used camera settings should be saved and reused the next time the `CameraEnhancer` is initialized. |
-| [ifSkipCameraInspection](#ifSkipCameraInspection)   | Determines whether to skip the initial camera inspection process.                                                              |
-| [isOpen](#isOpen)                                   | Checks if the camera is currently open and streaming video.                                                                    |
-| [isPaused](#isPaused)                               | Checks if the video stream is currently paused.                                                                                |
+| [getAllCameras](#getallcameras)                     | Retrieves a list of all available video input devices (cameras) on the current device.                                         |
+| [getAvailableResolutions](#getavailableresolutions) | Retrieves a list of available resolutions supported by the currently selected camera.                                          |
+| [getCameraState](#getcamerastate)                   | Retrieves the current state of the camera.                                                                                     |
+| [getResolution](#getresolution)                     | Gets the current resolution of the video stream.                                                                               |
+| [getSelectedCamera](#getselectedcamera)             | Returns the currently selected camera device.                                                                                  |
+| [getVideoSettings](#getvideosettings)               | Retrieves the current video settings applied to the camera stream.                                                             |
+| [ifSaveLastUsedCamera](#ifsavelastusedcamera)       | Determines whether the last used camera settings should be saved and reused the next time the `CameraEnhancer` is initialized. |
+| [ifSkipCameraInspection](#ifskipcamerainspection)   | Determines whether to skip the initial camera inspection process.                                                              |
+| [isOpen](#isopen)                                   | Checks if the camera is currently open and streaming video.                                                                    |
+| [isPaused](#ispaused)                               | Checks if the video stream is currently paused.                                                                                |
 | [open](#open)                                       | Opens the currently selected camera and starts the video stream.                                                               |
 | [pause](#pause)                                     | Pauses the video stream without closing the camera.                                                                            |
 | [resume](#resume)                                   | Resumes the video stream from a paused state.                                                                                  |
-| [selectCamera](#selectCamera)                       | Selects a specific camera for use by the `CameraEnhancer`.                                                                     |
-| [setResolution](#setResolution)                     | Sets the resolution of the video stream to a specified value.                                                                  |
-| [testCameraAccess](#testCameraAccess)               | Tests whether the application has access to the camera.                                                                        |
-| [updateVideoSettings](#updateVideoSettings)         | Updates the video settings for the camera stream with new constraints.                                                         |
-| [videoSrc](#videoSrc)                               | Sets or returns the source URL for the video stream to be used by the `CameraEnhancer`.                                        |
+| [selectCamera](#selectcamera)                       | Selects a specific camera for use by the `CameraEnhancer`.                                                                     |
+| [setResolution](#setresolution)                     | Sets the resolution of the video stream to a specified value.                                                                  |
+| [testCameraAccess](#testcameraaccess)               | Tests whether the application has access to the camera.                                                                        |
+| [updateVideoSettings](#updatevideosettings)         | Updates the video settings for the camera stream with new constraints.                                                         |
+| [videoSrc](#videosrc)                               | Sets or returns the source URL for the video stream to be used by the `CameraEnhancer`.                                        |
 
 **Advanced Camera Control**
 
 | Name                                                | Description                                                                     |
 | --------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [disableEnhancedFeatures](#disableEnhancedFeatures) | Disables one or more previously enabled enhanced features.                      |
-| [enableEnhancedFeatures](#enableEnhancedFeatures)   | Enables one or more enhanced features that require a license.                   |
-| [getAutoZoomRange](#getAutoZoomRange)               | Retrieves the current auto zoom range settings for the camera.                  |
-| [getCameraSettings](#getCameraSettings)             | Retrieves the current settings of the camera.                                   |
-| [getCapabilities](#getCapabilities)                 | Gets the capabilities of the current camera.                                    |
-| [getColorTemperature](#getColorTemperature)         | Retrieves the current color temperature setting of the camera's video feed.     |
-| [getExposureCompensation](#getExposureCompensation) | Retrieves the current exposure compensation setting of the camera's video feed. |
-| [getFocusSettings](#getFocusSettings)               | Retrieves the current focus settings of the camera.                             |
-| [getFrameRate](#getFrameRate)                       | Retrieves the current frame rate of the camera's video stream.                  |
-| [getZoomSettings](#getZoomSettings)                 | Retrieves the current zoom settings of the camera.                              |
+| [disableEnhancedFeatures](#disableenhancedfeatures) | Disables one or more previously enabled enhanced features.                      |
+| [enableEnhancedFeatures](#enableenhancedfeatures)   | Enables one or more enhanced features that require a license.                   |
+| [getAutoZoomRange](#getautozoomrange)               | Retrieves the current auto zoom range settings for the camera.                  |
+| [getCameraSettings](#getcamerasettings)             | Retrieves the current settings of the camera.                                   |
+| [getCapabilities](#getcapabilities)                 | Gets the capabilities of the current camera.                                    |
+| [getColorTemperature](#getcolortemperature)         | Retrieves the current color temperature setting of the camera's video feed.     |
+| [getExposureCompensation](#getexposurecompensation) | Retrieves the current exposure compensation setting of the camera's video feed. |
+| [getFocusSettings](#getfocussettings)               | Retrieves the current focus settings of the camera.                             |
+| [getFrameRate](#getframerate)                       | Retrieves the current frame rate of the camera's video stream.                  |
+| [getZoomSettings](#getzoomsettings)                 | Retrieves the current zoom settings of the camera.                              |
 | [isTorchOn](#istorchon)                             | Indicates whether the camera's torch (flashlight) is on.                        |
-| [resetZoom](#resetZoom)                             | Resets the zoom level of the camera to its default value.                       |
-| [setAutoZoomRange](#setAutoZoomRange)               | Sets the auto zoom range for the camera.                                        |
-| [setColorTemperature](#setColorTemperature)         | Sets the color temperature of the camera's video feed.                          |
-| [setExposureCompensation](#setExposureCompensation) | Sets the exposure compensation of the camera's video feed.                      |
-| [setFocus](#setFocus)                               | Sets the focus mode of the camera.                                              |
-| [setFrameRate](#setFrameRate)                       | Sets the frame rate of the camera's video stream.                               |
+| [resetZoom](#resetzoom)                             | Resets the zoom level of the camera to its default value.                       |
+| [setAutoZoomRange](#setautozoomrange)               | Sets the auto zoom range for the camera.                                        |
+| [setColorTemperature](#setcolortemperature)         | Sets the color temperature of the camera's video feed.                          |
+| [setExposureCompensation](#setexposurecompensation) | Sets the exposure compensation of the camera's video feed.                      |
+| [setFocus](#setfocus)                               | Sets the focus mode of the camera.                                              |
+| [setFrameRate](#setframerate)                       | Sets the frame rate of the camera's video stream.                               |
 | [setTorchMode](#settorchmode)                       | Sets the camera's torch mode to on, off, or automatic.                          |
-| [setZoom](#setZoom)                                 | Sets the zoom level of the camera.                                              |
+| [setZoom](#setzoom)                                 | Sets the zoom level of the camera.                                              |
 | [turnAutoTorch](#turnautotorch)                     | Enables automatic torch control based on image brightness.                     |
-| [turnOffTorch](#turnOffTorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
-| [turnOnTorch](#turnOnTorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
+| [turnOffTorch](#turnofftorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
+| [turnOnTorch](#turnontorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
 
 ## cameraOpenTimeout
 

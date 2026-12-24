@@ -26,81 +26,81 @@ breadcrumbText: API Reference
 
 | Name                                                                   | Description                                                                                                                    |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| [cameraOpenTimeout](./camera-control.md#cameraOpenTimeout)             | Specifies the timeout in milliseconds for opening the camera.                                                                  |
+| [cameraOpenTimeout](./camera-control.md#cameraopentimeout)             | Specifies the timeout in milliseconds for opening the camera.                                                                  |
 | [close](./camera-control.md#close)                                     | Closes the currently active camera and stops the video stream.                                                                 |
-| [getAllCameras](./camera-control.md#getAllCameras)                     | Retrieves a list of all available video input devices (cameras) on the current device.                                         |
-| [getAvailableResolutions](./camera-control.md#getAvailableResolutions) | Retrieves a list of available resolutions supported by the currently selected camera.                                          |
-| [getCameraState](./camera-control.md#getCameraState)                   | Retrieves the current state of the camera.                                                                                     |
-| [getResolution](./camera-control.md#getResolution)                     | Gets the current resolution of the video stream.                                                                               |
-| [getSelectedCamera](./camera-control.md#getSelectedCamera)             | Returns the currently selected camera device.                                                                                  |
-| [getVideoSettings](./camera-control.md#getVideoSettings)               | Retrieves the current video settings applied to the camera stream.                                                             |
-| [ifSaveLastUsedCamera](./camera-control.md#ifSaveLastUsedCamera)       | Determines whether the last used camera settings should be saved and reused the next time the `CameraEnhancer` is initialized. |
-| [ifSkipCameraInspection](./camera-control.md#ifSkipCameraInspection)   | Determines whether to skip the initial camera inspection process.                                                              |
-| [isOpen](./camera-control.md#isOpen)                                   | Checks if the camera is currently open and streaming video.                                                                    |
-| [isPaused](./camera-control.md#isPaused)                               | Checks if the video stream is currently paused.                                                                                |
+| [getAllCameras](./camera-control.md#getallcameras)                     | Retrieves a list of all available video input devices (cameras) on the current device.                                         |
+| [getAvailableResolutions](./camera-control.md#getavailableresolutions) | Retrieves a list of available resolutions supported by the currently selected camera.                                          |
+| [getCameraState](./camera-control.md#getcamerastate)                   | Retrieves the current state of the camera.                                                                                     |
+| [getResolution](./camera-control.md#getresolution)                     | Gets the current resolution of the video stream.                                                                               |
+| [getSelectedCamera](./camera-control.md#getselectedcamera)             | Returns the currently selected camera device.                                                                                  |
+| [getVideoSettings](./camera-control.md#getvideosettings)               | Retrieves the current video settings applied to the camera stream.                                                             |
+| [ifSaveLastUsedCamera](./camera-control.md#ifsavelastusedcamera)       | Determines whether the last used camera settings should be saved and reused the next time the `CameraEnhancer` is initialized. |
+| [ifSkipCameraInspection](./camera-control.md#ifskipcamerainspection)   | Determines whether to skip the initial camera inspection process.                                                              |
+| [isOpen](./camera-control.md#isopen)                                   | Checks if the camera is currently open and streaming video.                                                                    |
+| [isPaused](./camera-control.md#ispaused)                               | Checks if the video stream is currently paused.                                                                                |
 | [open](./camera-control.md#open)                                       | Opens the currently selected camera and starts the video stream.                                                               |
 | [pause](./camera-control.md#pause)                                     | Pauses the video stream without closing the camera.                                                                            |
 | [resume](./camera-control.md#resume)                                   | Resumes the video stream from a paused state.                                                                                  |
-| [selectCamera](./camera-control.md#selectCamera)                       | Selects a specific camera for use by the `CameraEnhancer`.                                                                     |
-| [setResolution](./camera-control.md#setResolution)                     | Sets the resolution of the video stream to a specified value.                                                                  |
-| [testCameraAccess](./camera-control.md#testCameraAccess)               | Tests whether the application has access to the camera.                                                                        |
-| [updateVideoSettings](./camera-control.md#updateVideoSettings)         | Updates the video settings for the camera stream with new constraints.                                                         |
-| [videoSrc](./camera-control.md#videoSrc)                               | Sets or returns the source URL for the video stream to be used by the `CameraEnhancer`.                                        |
+| [selectCamera](./camera-control.md#selectcamera)                       | Selects a specific camera for use by the `CameraEnhancer`.                                                                     |
+| [setResolution](./camera-control.md#setresolution)                     | Sets the resolution of the video stream to a specified value.                                                                  |
+| [testCameraAccess](./camera-control.md#testcameraaccess)               | Tests whether the application has access to the camera.                                                                        |
+| [updateVideoSettings](./camera-control.md#updatevideosettings)         | Updates the video settings for the camera stream with new constraints.                                                         |
+| [videoSrc](./camera-control.md#videosrc)                               | Sets or returns the source URL for the video stream to be used by the `CameraEnhancer`.                                        |
 
 ### Advanced Camera Control
 
 | Name                                                                   | Description                                                                     |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [disableEnhancedFeatures](./camera-control.md#disableEnhancedFeatures) | Disables one or more previously enabled enhanced features.                      |
-| [enableEnhancedFeatures](./camera-control.md#enableEnhancedFeatures)   | Enables one or more enhanced features that require a license.                   |
-| [getAutoZoomRange](./camera-control.md#getAutoZoomRange)               | Retrieves the current auto zoom range settings for the camera.                  |
-| [getCameraSettings](./camera-control.md#getCameraSettings)             | Retrieves the current settings of the camera.                                   |
-| [getCapabilities](./camera-control.md#getCapabilities)                 | Gets the capabilities of the current camera.                                    |
-| [getColorTemperature](./camera-control.md#getColorTemperature)         | Retrieves the current color temperature setting of the camera's video feed.     |
-| [getExposureCompensation](./camera-control.md#getExposureCompensation) | Retrieves the current exposure compensation setting of the camera's video feed. |
-| [getFocusSettings](./camera-control.md#getFocusSettings)               | Retrieves the current focus settings of the camera.                             |
-| [getFrameRate](./camera-control.md#getFrameRate)                       | Retrieves the current frame rate of the camera's video stream.                  |
-| [getZoomSettings](./camera-control.md#getZoomSettings)                 | Retrieves the current zoom settings of the camera.                              |
+| [disableEnhancedFeatures](./camera-control.md#disableenhancedfeatures) | Disables one or more previously enabled enhanced features.                      |
+| [enableEnhancedFeatures](./camera-control.md#enableenhancedfeatures)   | Enables one or more enhanced features that require a license.                   |
+| [getAutoZoomRange](./camera-control.md#getautozoomrange)               | Retrieves the current auto zoom range settings for the camera.                  |
+| [getCameraSettings](./camera-control.md#getcamerasettings)             | Retrieves the current settings of the camera.                                   |
+| [getCapabilities](./camera-control.md#getcapabilities)                 | Gets the capabilities of the current camera.                                    |
+| [getColorTemperature](./camera-control.md#getcolortemperature)         | Retrieves the current color temperature setting of the camera's video feed.     |
+| [getExposureCompensation](./camera-control.md#getexposurecompensation) | Retrieves the current exposure compensation setting of the camera's video feed. |
+| [getFocusSettings](./camera-control.md#getfocussettings)               | Retrieves the current focus settings of the camera.                             |
+| [getFrameRate](./camera-control.md#getframerate)                       | Retrieves the current frame rate of the camera's video stream.                  |
+| [getZoomSettings](./camera-control.md#getzoomsettings)                 | Retrieves the current zoom settings of the camera.                              |
 | [isTorchOn](./camera-control.md#istorchon)                             | Indicates whether the camera's torch (flashlight) is on.                        |
-| [resetZoom](./camera-control.md#resetZoom)                             | Resets the zoom level of the camera to its default value.                       |
-| [setAutoZoomRange](./camera-control.md#setAutoZoomRange)               | Sets the auto zoom range for the camera.                                        |
-| [setColorTemperature](./camera-control.md#setColorTemperature)         | Sets the color temperature of the camera's video feed.                          |
-| [setExposureCompensation](./camera-control.md#setExposureCompensation) | Sets the exposure compensation of the camera's video feed.                      |
-| [setFocus](./camera-control.md#setFocus)                               | Sets the focus mode of the camera.                                              |
-| [setFrameRate](./camera-control.md#setFrameRate)                       | Sets the frame rate of the camera's video stream.                               |
+| [resetZoom](./camera-control.md#resetzoom)                             | Resets the zoom level of the camera to its default value.                       |
+| [setAutoZoomRange](./camera-control.md#setautozoomrange)               | Sets the auto zoom range for the camera.                                        |
+| [setColorTemperature](./camera-control.md#setcolortemperature)         | Sets the color temperature of the camera's video feed.                          |
+| [setExposureCompensation](./camera-control.md#setexposurecompensation) | Sets the exposure compensation of the camera's video feed.                      |
+| [setFocus](./camera-control.md#setfocus)                               | Sets the focus mode of the camera.                                              |
+| [setFrameRate](./camera-control.md#setframerate)                       | Sets the frame rate of the camera's video stream.                               |
 | [setTorchMode](./camera-control.md#settorchmode)                       | Sets the camera's torch mode to on, off, or automatic.                          |
-| [setZoom](./camera-control.md#setZoom)                                 | Sets the zoom level of the camera.                                              |
+| [setZoom](./camera-control.md#setzoom)                                 | Sets the zoom level of the camera.                                              |
 | [turnAutoTorch](./camera-control.md#turnautotorch)                     | Enables automatic torch control based on image brightness.                     |
-| [turnOffTorch](./camera-control.md#turnOffTorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
-| [turnOnTorch](./camera-control.md#turnOnTorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
+| [turnOffTorch](./camera-control.md#turnofftorch)                       | Turns off the camera's torch (flashlight) mode.                                 |
+| [turnOnTorch](./camera-control.md#turnontorch)                         | Turns on the camera's torch (flashlight) mode, if supported.                    |
 
 ### Frame Acquisition
 
 | Name                                                                                | Description                                                                                                            |
 | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| [fetchImage](./acquisition.md#fetchImage)                                           | Fetches the current frame from the camera's video feed.                                                                |
-| [getColourChannelUsageType](./acquisition.md#getColourChannelUsageType)             | Retrieves the current usage type for color channels in images.                                                         |
-| [getImage](./acquisition.md#getImage)                                               | Retrieves a buffered image, of type `DSImageData`.                                                                     |
-| [getPixelFormat](./acquisition.md#getPixelFormat)                                   | Retrieves the current pixel format used for images fetched from the camera.                                            |
-| [getScanRegion](./acquisition.md#getScanRegion)                                     | Retrieves the current scan region set within the camera's view.                                                        |
-| [hasNextImageToFetch](./acquisition.md#hasNextImageToFetch)                         | Determines whether there are more images available to fetch.                                                           |
-| [isBufferEmpty](./acquisition.md#isBufferEmpty)                                     | Determines whether the buffer is currently empty.                                                                      |
-| [setColourChannelUsageType](./acquisition.md#setColourChannelUsageType)             | Sets the usage type for color channels in images.                                                                      |
-| [setPixelFormat](./acquisition.md#setPixelFormat)                                   | Sets the pixel format for the images fetched from the camera.                                                          |
-| [setScanRegion](./acquisition.md#setScanRegion)                                     | Sets the scan region within the camera's view which limits the frame acquisition to a specific area of the video feed. |
-| [singleFrameMode](./acquisition.md#singleFrameMode)                                 | Controls the single-frame mode of the `CameraEnhancer`.                                                                |
-| [takePhoto](./acquisition.md#takePhoto)                                             | Initiates a sequence to capture a single frame/image, halting the video stream temporarily.                            |
+| [fetchImage](./acquisition.md#fetchimage)                                           | Fetches the current frame from the camera's video feed.                                                                |
+| [getColourChannelUsageType](./acquisition.md#getcolourchannelusagetype)             | Retrieves the current usage type for color channels in images.                                                         |
+| [getImage](./acquisition.md#getimage)                                               | Retrieves a buffered image, of type `DSImageData`.                                                                     |
+| [getPixelFormat](./acquisition.md#getpixelformat)                                   | Retrieves the current pixel format used for images fetched from the camera.                                            |
+| [getScanRegion](./acquisition.md#getscanregion)                                     | Retrieves the current scan region set within the camera's view.                                                        |
+| [hasNextImageToFetch](./acquisition.md#hasnextimagetofetch)                         | Determines whether there are more images available to fetch.                                                           |
+| [isBufferEmpty](./acquisition.md#isbufferempty)                                     | Determines whether the buffer is currently empty.                                                                      |
+| [setColourChannelUsageType](./acquisition.md#setcolourchannelusagetype)             | Sets the usage type for color channels in images.                                                                      |
+| [setPixelFormat](./acquisition.md#setpixelformat)                                   | Sets the pixel format for the images fetched from the camera.                                                          |
+| [setScanRegion](./acquisition.md#setscanregion)                                     | Sets the scan region within the camera's view which limits the frame acquisition to a specific area of the video feed. |
+| [singleFrameMode](./acquisition.md#singleframemode)                                 | Controls the single-frame mode of the `CameraEnhancer`.                                                                |
+| [takePhoto](./acquisition.md#takephoto)                                             | Initiates a sequence to capture a single frame/image, halting the video stream temporarily.                            |
 
 ### UI
 
 | Name                                                                         | Description                                                                                         |
 | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [convertToPageCoordinates](./ui.md#convertToPageCoordinates)                 | Converts coordinates from the video's coordinate system to coordinates relative to the whole page.  |
-| [convertToClientCoordinates](./ui.md#convertToClientCoordinates)             | Converts coordinates from the video's coordinate system to coordinates relative to the viewport.    |
-| [convertToScanRegionCoordinates](./ui.md#convertToScanRegionCoordinates)     | Converts coordinates from the video's coordinate system to coordinates relative to the scan region. |
+| [convertToPageCoordinates](./ui.md#converttopagecoordinates)                 | Converts coordinates from the video's coordinate system to coordinates relative to the whole page.  |
+| [convertToClientCoordinates](./ui.md#converttoclientcoordinates)             | Converts coordinates from the video's coordinate system to coordinates relative to the viewport.    |
+| [convertToScanRegionCoordinates](./ui.md#converttoscanregioncoordinates)     | Converts coordinates from the video's coordinate system to coordinates relative to the scan region. |
 | [convertToContainCoordinates](./ui.md#converttocontaincoordinates)         | Converts coordinates from the `fit: cover` to `fit: contain` mode.                                  |
-| [setCameraView](./ui.md#setCameraView)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
-| [getCameraView](./ui.md#getCameraView)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
+| [setCameraView](./ui.md#setcameraview)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
+| [getCameraView](./ui.md#getcameraview)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
 
 ### Auxiliary
 
@@ -115,54 +115,54 @@ breadcrumbText: API Reference
 
 | Name                                                                           | Description                                                                                 |
 | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| `static`  [createInstance](./cameraview.md#createInstance)                     | Initializes a new instance of the `CameraView` class with optional UI customization.        |
+| `static`  [createInstance](./cameraview.md#createinstance)                     | Initializes a new instance of the `CameraView` class with optional UI customization.        |
 | [dispose](./cameraview.md#dispose)                                             | Releases all resources used by the `CameraView` instance.                                   |
 | [disposed](./cameraview.md#disposed)                                           | Returns whether the `CameraView` instance has been disposed of.                             |
-| `static` [defaultUIElementURL](./cameraview.md#defaultUIElementURL)            | Specifies the URL to a default UI definition file.                                          |
-| [getUIElement](./cameraview.md#getUIElement)                                   | Retrieves the current UI element associated with the `CameraView` instance.                 |
-| [setUIElement](./cameraview.md#setUIElement)                                   | Sets a specific `HTMLDivElement` as the UI element for the `CameraView` instance.           |
-| [createDrawingLayer](./cameraview.md#createDrawingLayer)                       | Creates a new `DrawingLayer` object.                                                        |
-| [getDrawingLayer](./cameraview.md#getDrawingLayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                            |
-| [getAllDrawingLayers](./cameraview.md#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
-| [clearUserDefinedDrawingLayers](./cameraview.md#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                             |
-| [deleteUserDefinedDrawingLayer](./cameraview.md#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
-| [getSelectedDrawingItems](./cameraview.md#getSelectedDrawingItems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
-| [clearAllInnerDrawingItems](./cameraview.md#clearAllInnerDrawingItems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
-| [getVideoElement](./cameraview.md#getVideoElement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
-| [setVideoFit](./cameraview.md#setVideoFit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
-| [getVideoFit](./cameraview.md#getVideoFit)                                     | Retrieves the current value of the `object-fit` CSS property.                               |
-| [getVisibleRegionOfVideo](./cameraview.md#getVisibleRegionOfVideo)             | Returns the region of the video that is currently visible to the user.                      |
-| [setScanRegionMaskStyle](./cameraview.md#setScanRegionMaskStyle)               | Sets the style of the scan region mask, including line width, stroke color, and fill color. |
-| [getScanRegionMaskStyle](./cameraview.md#getScanRegionMaskStyle)               | Retrieves the current style of the scan region mask.                                        |
-| [setScanRegionMaskVisible](./cameraview.md#setScanRegionMaskVisible)           | Sets the visibility of the scan region mask.                                                |
-| [isScanRegionMaskVisible](./cameraview.md#isScanRegionMaskVisible)             | Checks if the scan region mask is currently visible.                                        |
-| [setScanLaserVisible](./cameraview.md#setScanLaserVisible)                     | Sets the visibility of the scan laser effect.                                               |
-| [isScanLaserVisible](./cameraview.md#isScanLaserVisible)                       | Checks if the scan laser effect is currently visible.                                       |
-| [getTipConfig](./cameraview.md#getTipConfig)                                   | Retrieves the current configuration of the tip message box.                                 |
-| [setTipConfig](./cameraview.md#setTipConfig)                                   | Applies configuration settings to the tip message box.                                      |
-| [setTipVisible](./cameraview.md#setTipVisible)                                 | Controls the visibility of the tip message box on the screen.                               |
-| [isTipVisible](./cameraview.md#isTipVisible)                                   | Checks whether the tip message box is currently visible.                                    |
-| [updateTipMessage](./cameraview.md#updateTipMessage)                           | Updates the message displayed in the tip message box.                                       |
-| [setPowerByMessageVisible](./cameraview.md#setPowerByMessageVisible)           | Sets the visibility of the `Powered by Dynamsoft` message.                                  |
-| [isPowerByMessageVisible](./cameraview.md#isPowerByMessageVisible)             | Checks if the `Powered by Dynamsoft` message is currently visible.                          |
+| `static` [defaultUIElementURL](./cameraview.md#defaultuielementurl)            | Specifies the URL to a default UI definition file.                                          |
+| [getUIElement](./cameraview.md#getuielement)                                   | Retrieves the current UI element associated with the `CameraView` instance.                 |
+| [setUIElement](./cameraview.md#setuielement)                                   | Sets a specific `HTMLDivElement` as the UI element for the `CameraView` instance.           |
+| [createDrawingLayer](./cameraview.md#createdrawinglayer)                       | Creates a new `DrawingLayer` object.                                                        |
+| [getDrawingLayer](./cameraview.md#getdrawinglayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                            |
+| [getAllDrawingLayers](./cameraview.md#getalldrawinglayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
+| [clearUserDefinedDrawingLayers](./cameraview.md#clearuserdefineddrawinglayers) | Clears all user-defined `DrawingLayer` objects.                                             |
+| [deleteUserDefinedDrawingLayer](./cameraview.md#deleteuserdefineddrawinglayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
+| [getSelectedDrawingItems](./cameraview.md#getselecteddrawingitems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
+| [clearAllInnerDrawingItems](./cameraview.md#clearallinnerdrawingitems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
+| [getVideoElement](./cameraview.md#getvideoelement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
+| [setVideoFit](./cameraview.md#setvideofit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
+| [getVideoFit](./cameraview.md#getvideofit)                                     | Retrieves the current value of the `object-fit` CSS property.                               |
+| [getVisibleRegionOfVideo](./cameraview.md#getvisibleregionofvideo)             | Returns the region of the video that is currently visible to the user.                      |
+| [setScanRegionMaskStyle](./cameraview.md#setscanregionmaskstyle)               | Sets the style of the scan region mask, including line width, stroke color, and fill color. |
+| [getScanRegionMaskStyle](./cameraview.md#getscanregionmaskstyle)               | Retrieves the current style of the scan region mask.                                        |
+| [setScanRegionMaskVisible](./cameraview.md#setscanregionmaskvisible)           | Sets the visibility of the scan region mask.                                                |
+| [isScanRegionMaskVisible](./cameraview.md#isscanregionmaskvisible)             | Checks if the scan region mask is currently visible.                                        |
+| [setScanLaserVisible](./cameraview.md#setscanlaservisible)                     | Sets the visibility of the scan laser effect.                                               |
+| [isScanLaserVisible](./cameraview.md#isscanlaservisible)                       | Checks if the scan laser effect is currently visible.                                       |
+| [getTipConfig](./cameraview.md#gettipconfig)                                   | Retrieves the current configuration of the tip message box.                                 |
+| [setTipConfig](./cameraview.md#settipconfig)                                   | Applies configuration settings to the tip message box.                                      |
+| [setTipVisible](./cameraview.md#settipvisible)                                 | Controls the visibility of the tip message box on the screen.                               |
+| [isTipVisible](./cameraview.md#istipvisible)                                   | Checks whether the tip message box is currently visible.                                    |
+| [updateTipMessage](./cameraview.md#updatetipmessage)                           | Updates the message displayed in the tip message box.                                       |
+| [setPowerByMessageVisible](./cameraview.md#setpowerbymessagevisible)           | Sets the visibility of the `Powered by Dynamsoft` message.                                  |
+| [isPowerByMessageVisible](./cameraview.md#ispowerbymessagevisible)             | Checks if the `Powered by Dynamsoft` message is currently visible.                          |
              
 ### Class ImageEditorView
 
 | Name                                                                                | Description                                                                                      |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `static` [createInstance](./imageeditorview.md#createInstance)                      | Initializes a new instance of the `ImageEditorView` class.                                       |
+| `static` [createInstance](./imageeditorview.md#createinstance)                      | Initializes a new instance of the `ImageEditorView` class.                                       |
 | [dispose](./imageeditorview.md#dispose)                                             | Releases all resources used by the `ImageEditorView` instance.                                   |
 | [disposed](./imageeditorview.md#disposed)                                           | Returns whether the `ImageEditorView` instance has been disposed of.                             |
-| [getUIElement](./imageeditorview.md#getUIElement)                                   | Returns the `HTMLDivElement`, where the `ImageEditorView` UI is loaded.                          |
-| [setUIElement](./imageeditorview.md#setUIElement)                                   | Sets a specific `HTMLDivElement`, where the UI element for the `ImageEditorView` will be loaded. |
-| [setOriginalImage](./imageeditorview.md#setOriginalImage)                           | Sets the image to be drawn on the `ImageEditorView`.                                             |
-| [getOriginalImage](./imageeditorview.md#getOriginalImage)                           | Returns the current image drawn on the `ImageEditorView`.                                        |
-| [createDrawingLayer](./imageeditorview.md#createDrawingLayer)                       | Creates a new `DrawingLayer` object and returns it.                                              |
-| [getDrawingLayer](./imageeditorview.md#getDrawingLayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                                 |
-| [getAllDrawingLayers](./imageeditorview.md#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.            |
-| [clearUserDefinedDrawingLayers](./imageeditorview.md#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                                  |
-| [deleteUserDefinedDrawingLayer](./imageeditorview.md#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object specified by its unique identifier (ID).            |
-| [getSelectedDrawingItems](./imageeditorview.md#getSelectedDrawingItems)             | Returns an array of all selected DrawingItem instances across different layers.   |
+| [getUIElement](./imageeditorview.md#getuielement)                                   | Returns the `HTMLDivElement`, where the `ImageEditorView` UI is loaded.                          |
+| [setUIElement](./imageeditorview.md#setuielement)                                   | Sets a specific `HTMLDivElement`, where the UI element for the `ImageEditorView` will be loaded. |
+| [setOriginalImage](./imageeditorview.md#setoriginalimage)                           | Sets the image to be drawn on the `ImageEditorView`.                                             |
+| [getOriginalImage](./imageeditorview.md#getoriginalimage)                           | Returns the current image drawn on the `ImageEditorView`.                                        |
+| [createDrawingLayer](./imageeditorview.md#createdrawinglayer)                       | Creates a new `DrawingLayer` object and returns it.                                              |
+| [getDrawingLayer](./imageeditorview.md#getdrawinglayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                                 |
+| [getAllDrawingLayers](./imageeditorview.md#getalldrawinglayers)                     | Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.            |
+| [clearUserDefinedDrawingLayers](./imageeditorview.md#clearuserdefineddrawinglayers) | Clears all user-defined `DrawingLayer` objects.                                                  |
+| [deleteUserDefinedDrawingLayer](./imageeditorview.md#deleteuserdefineddrawinglayer) | Deletes a user-defined `DrawingLayer` object specified by its unique identifier (ID).            |
+| [getSelectedDrawingItems](./imageeditorview.md#getselecteddrawingitems)             | Returns an array of all selected DrawingItem instances across different layers.   |
 
 ## Auxiliary Classes
 
@@ -250,7 +250,7 @@ Child classes based on `DrawingItem`
 | [setDrawingItems()](./drawinglayer.md#setdrawingitems)       | Sets the layer's `DrawingItem` objects, replacing any existing items.                     |
 | [getDrawingItems()](./drawinglayer.md#getdrawingitems)       | Retrieves `DrawingItem` objects from the layer, optionally filtered by a custom function. |
 | [getSelectedDrawingItems()](./drawinglayer.md#getselecteddrawingitems) | Returns the selected `DrawingItem` objects of the layer.                                  |
-| [hasDrawingItem()](./drawinglayer.md#hasDrawingItem)         | Checks if a specific `DrawingItem` exists within the layer.                               |
+| [hasDrawingItem()](./drawinglayer.md#hasdrawingitem)         | Checks if a specific `DrawingItem` exists within the layer.                               |
 | [clearDrawingItems()](./drawinglayer.md#cleardrawingitems)   | Clears all `DrawingItem` objects from the layer.                                          |
 | [renderAll()](./drawinglayer.md#renderall)                   | Forces a re-render of all `DrawingItem` objects on the layer.                             |
 | [onSelectionChanged()](./drawinglayer.md#onselectionchanged) | Event triggered when `DrawingItem` objects are selected or deselected.                    |

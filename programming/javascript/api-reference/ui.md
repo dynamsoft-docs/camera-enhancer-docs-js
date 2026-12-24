@@ -14,12 +14,12 @@ permalink: /programming/javascript/api-reference/ui.html
 
 | Name                                                                  | Description                                                                                         |
 | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [convertToScanRegionCoordinates](#convertToScanRegionCoordinates)     | Converts coordinates from the video's coordinate system to coordinates relative to the scan region. |
-| [convertToPageCoordinates](#convertToPageCoordinates)                 | Converts coordinates from the video's coordinate system to coordinates relative to the whole page.  |
-| [convertToClientCoordinates](#convertToClientCoordinates)             | Converts coordinates from the video's coordinate system to coordinates relative to the viewport.    |
+| [convertToScanRegionCoordinates](#converttoscanregioncoordinates)     | Converts coordinates from the video's coordinate system to coordinates relative to the scan region. |
+| [convertToPageCoordinates](#converttopagecoordinates)                 | Converts coordinates from the video's coordinate system to coordinates relative to the whole page.  |
+| [convertToClientCoordinates](#converttoclientcoordinates)             | Converts coordinates from the video's coordinate system to coordinates relative to the viewport.    |
 | [convertToContainCoordinates](#converttocontaincoordinates)            | Converts coordinates from the `fit: cover` to `fit: contain` mode.                                  |
-| [setCameraView](#setCameraView)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
-| [getCameraView](#getCameraView)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
+| [setCameraView](#setcameraview)                                       | Sets the `CameraView` instance to be used with the `CameraEnhancer`.                                |
+| [getCameraView](#getcameraview)                                       | Retrieves the current `CameraView` instance associated with the `CameraEnhancer`.                   |
 
 ## convertToScanRegionCoordinates
 

@@ -14,19 +14,19 @@ permalink: /programming/javascript/api-reference/imageeditorview.html
 
 | Name                                                            | Description                                                                                      |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `static` [createInstance](#createInstance)                      | Initializes a new instance of the `ImageEditorView` class.                                       |
+| `static` [createInstance](#createinstance)                      | Initializes a new instance of the `ImageEditorView` class.                                       |
 | [dispose](#dispose)                                             | Releases all resources used by the `ImageEditorView` instance.                                   |
 | [disposed](#disposed)                                           | Returns whether the `ImageEditorView` instance has been disposed of.                             |
-| [getUIElement](#getUIElement)                                   | Returns the `HTMLDivElement`, where the `ImageEditorView` UI is loaded.                          |
-| [setUIElement](#setUIElement)                                   | Sets a specific `HTMLDivElement`, where the UI element for the `ImageEditorView` will be loaded. |
-| [setOriginalImage](#setOriginalImage)                           | Sets the image to be drawn on the `ImageEditorView`.                                             |
-| [getOriginalImage](#getOriginalImage)                           | Returns the current image drawn on the `ImageEditorView`.                                        |
-| [createDrawingLayer](#createDrawingLayer)                       | Creates a new `DrawingLayer` object and returns it.                                              |
-| [getDrawingLayer](#getDrawingLayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                                 |
-| [getAllDrawingLayers](#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.            |
-| [clearUserDefinedDrawingLayers](#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                                  |
-| [deleteUserDefinedDrawingLayer](#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object specified by its unique identifier (ID).            |
-| [getSelectedDrawingItems](#getSelectedDrawingItems)             | Returns an array of all selected DrawingItem instances across different layers.                  |
+| [getUIElement](#getuielement)                                   | Returns the `HTMLDivElement`, where the `ImageEditorView` UI is loaded.                          |
+| [setUIElement](#setuielement)                                   | Sets a specific `HTMLDivElement`, where the UI element for the `ImageEditorView` will be loaded. |
+| [setOriginalImage](#setoriginalimage)                           | Sets the image to be drawn on the `ImageEditorView`.                                             |
+| [getOriginalImage](#getoriginalimage)                           | Returns the current image drawn on the `ImageEditorView`.                                        |
+| [createDrawingLayer](#createdrawinglayer)                       | Creates a new `DrawingLayer` object and returns it.                                              |
+| [getDrawingLayer](#getdrawinglayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                                 |
+| [getAllDrawingLayers](#getalldrawinglayers)                     | Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.            |
+| [clearUserDefinedDrawingLayers](#clearuserdefineddrawinglayers) | Clears all user-defined `DrawingLayer` objects.                                                  |
+| [deleteUserDefinedDrawingLayer](#deleteuserdefineddrawinglayer) | Deletes a user-defined `DrawingLayer` object specified by its unique identifier (ID).            |
+| [getSelectedDrawingItems](#getselecteddrawingitems)             | Returns an array of all selected DrawingItem instances across different layers.                  |
 
 ## createInstance
 

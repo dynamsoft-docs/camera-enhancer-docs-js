@@ -14,18 +14,18 @@ permalink: /programming/javascript/api-reference/acquisition.html
 
 | Name                                                                | Description                                                                                                            |
 | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| [fetchImage](#fetchImage)                                           | Fetches the current frame from the camera's video feed.                                                                |
-| [getColourChannelUsageType](#getColourChannelUsageType)             | Retrieves the current usage type for color channels in images.                                                         |
-| [getImage](#getImage)                                               | Retrieves a buffered image, of type `DSImageData`.                                                                     |
-| [getPixelFormat](#getPixelFormat)                                   | Retrieves the current pixel format used for images fetched from the camera.                                            |
-| [getScanRegion](#getScanRegion)                                     | Retrieves the current scan region set within the camera's view.                                                        |
-| [hasNextImageToFetch](#hasNextImageToFetch)                         | Determines whether there are more images available to fetch.                                                           |
-| [isBufferEmpty](#isBufferEmpty)                                     | Determines whether the buffer is currently empty.                                                                      |
-| [setColourChannelUsageType](#setColourChannelUsageType)             | Sets the usage type for color channels in images.                                                                      |
-| [setPixelFormat](#setPixelFormat)                                   | Sets the pixel format for the images fetched from the camera.                                                          |
-| [setScanRegion](#setScanRegion)                                     | Sets the scan region within the camera's view which limits the frame acquisition to a specific area of the video feed. |
-| [singleFrameMode](#singleFrameMode)                                 | Controls the single-frame mode of the `CameraEnhancer`.                                                                |
-| [takePhoto](#takePhoto)                                             | Initiates a sequence to capture a single frame/image, halting the video stream temporarily.                            |
+| [fetchImage](#fetchimage)                                           | Fetches the current frame from the camera's video feed.                                                                |
+| [getColourChannelUsageType](#getcolourchannelusagetype)             | Retrieves the current usage type for color channels in images.                                                         |
+| [getImage](#getimage)                                               | Retrieves a buffered image, of type `DSImageData`.                                                                     |
+| [getPixelFormat](#getpixelformat)                                   | Retrieves the current pixel format used for images fetched from the camera.                                            |
+| [getScanRegion](#getscanregion)                                     | Retrieves the current scan region set within the camera's view.                                                        |
+| [hasNextImageToFetch](#hasnextimagetofetch)                         | Determines whether there are more images available to fetch.                                                           |
+| [isBufferEmpty](#isbufferempty)                                     | Determines whether the buffer is currently empty.                                                                      |
+| [setColourChannelUsageType](#setcolourchannelusagetype)             | Sets the usage type for color channels in images.                                                                      |
+| [setPixelFormat](#setpixelformat)                                   | Sets the pixel format for the images fetched from the camera.                                                          |
+| [setScanRegion](#setscanregion)                                     | Sets the scan region within the camera's view which limits the frame acquisition to a specific area of the video feed. |
+| [singleFrameMode](#singleframemode)                                 | Controls the single-frame mode of the `CameraEnhancer`.                                                                |
+| [takePhoto](#takephoto)                                             | Initiates a sequence to capture a single frame/image, halting the video stream temporarily.                            |
 
 <!--
 ## addImageToBuffer

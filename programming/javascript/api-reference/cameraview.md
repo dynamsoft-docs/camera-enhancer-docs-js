@@ -14,36 +14,36 @@ permalink: /programming/javascript/api-reference/cameraview.html
 
 | Name                                                        | Description                                                                                 |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [createInstance](#createInstance)                               | Initializes a new instance of the `CameraView` class with optional UI customization.        |
+| [createInstance](#createinstance)                               | Initializes a new instance of the `CameraView` class with optional UI customization.        |
 | [dispose](#dispose)                                             | Releases all resources used by the `CameraView` instance.                                   |
 | [disposed](#disposed)                                           | Returns whether the `CameraView` instance has been disposed of.                             |
-| [defaultUIElementURL](#defaultUIElementURL)                     | Specifies the URL to a default UI definition file.                                          |
-| [getUIElement](#getUIElement)                                   | Retrieves the current UI element associated with the `CameraView` instance.                 |
-| [setUIElement](#setUIElement)                                   | Sets a specific `HTMLDivElement` as the UI element for the `CameraView` instance.           |
-| [createDrawingLayer](#createDrawingLayer)                       | Creates a new `DrawingLayer` object.                                                        |
-| [getDrawingLayer](#getDrawingLayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                            |
-| [getAllDrawingLayers](#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
-| [clearUserDefinedDrawingLayers](#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                             |
-| [deleteUserDefinedDrawingLayer](#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
-| [getSelectedDrawingItems](#getSelectedDrawingItems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
-| [clearAllInnerDrawingItems](#clearAllInnerDrawingItems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
-| [getVideoElement](#getVideoElement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
-| [setVideoFit](#setVideoFit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
-| [getVideoFit](#getVideoFit)                                     | Retrieves the current value of the `object-fit` CSS property.                               |
-| [getVisibleRegionOfVideo](#getVisibleRegionOfVideo)             | Returns the region of the video that is currently visible to the user.                      |
-| [setScanRegionMaskStyle](#setScanRegionMaskStyle)               | Sets the style of the scan region mask, including line width, stroke color, and fill color. |
-| [getScanRegionMaskStyle](#getScanRegionMaskStyle)               | Retrieves the current style of the scan region mask.                                        |
-| [setScanRegionMaskVisible](#setScanRegionMaskVisible)           | Sets the visibility of the scan region mask.                                                |
-| [isScanRegionMaskVisible](#isScanRegionMaskVisible)             | Checks if the scan region mask is currently visible.                                        |
-| [setScanLaserVisible](#setScanLaserVisible)                     | Sets the visibility of the scan laser effect.                                               |
-| [isScanLaserVisible](#isScanLaserVisible)                       | Checks if the scan laser effect is currently visible.                                       |
-| [getTipConfig](#getTipConfig)                                   | Retrieves the current configuration of the tip message box.                                 |
-| [setTipConfig](#setTipConfig)                                   | Applies configuration settings to the tip message box.                                      |
-| [setTipVisible](#setTipVisible)                                 | Controls the visibility of the tip message box on the screen.                               |
-| [isTipVisible](#isTipVisible)                                   | Checks whether the tip message box is currently visible.                                    |
-| [updateTipMessage](#updateTipMessage)                           | Updates the message displayed in the tip message box.                                       |
-| [setPowerByMessageVisible](#setPowerByMessageVisible)           | Sets the visibility of the `Powered by Dynamsoft` message.                                  |
-| [isPowerByMessageVisible](#isPowerByMessageVisible)             | Checks if the `Powered by Dynamsoft` message is currently visible.                          |
+| [defaultUIElementURL](#defaultuielementurl)                     | Specifies the URL to a default UI definition file.                                          |
+| [getUIElement](#getuielement)                                   | Retrieves the current UI element associated with the `CameraView` instance.                 |
+| [setUIElement](#setuielement)                                   | Sets a specific `HTMLDivElement` as the UI element for the `CameraView` instance.           |
+| [createDrawingLayer](#createdrawinglayer)                       | Creates a new `DrawingLayer` object.                                                        |
+| [getDrawingLayer](#getdrawinglayer)                             | Retrieves a `DrawingLayer` object by its unique identifier (ID).                            |
+| [getAllDrawingLayers](#getalldrawinglayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
+| [clearUserDefinedDrawingLayers](#clearuserdefineddrawinglayers) | Clears all user-defined `DrawingLayer` objects.                                             |
+| [deleteUserDefinedDrawingLayer](#deleteuserdefineddrawinglayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
+| [getSelectedDrawingItems](#getselecteddrawingitems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
+| [clearAllInnerDrawingItems](#clearallinnerdrawingitems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
+| [getVideoElement](#getvideoelement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
+| [setVideoFit](#setvideofit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
+| [getVideoFit](#getvideofit)                                     | Retrieves the current value of the `object-fit` CSS property.                               |
+| [getVisibleRegionOfVideo](#getvisibleregionofvideo)             | Returns the region of the video that is currently visible to the user.                      |
+| [setScanRegionMaskStyle](#setscanregionmaskstyle)               | Sets the style of the scan region mask, including line width, stroke color, and fill color. |
+| [getScanRegionMaskStyle](#getscanregionmaskstyle)               | Retrieves the current style of the scan region mask.                                        |
+| [setScanRegionMaskVisible](#setscanregionmaskvisible)           | Sets the visibility of the scan region mask.                                                |
+| [isScanRegionMaskVisible](#isscanregionmaskvisible)             | Checks if the scan region mask is currently visible.                                        |
+| [setScanLaserVisible](#setscanlaservisible)                     | Sets the visibility of the scan laser effect.                                               |
+| [isScanLaserVisible](#isscanlaservisible)                       | Checks if the scan laser effect is currently visible.                                       |
+| [getTipConfig](#gettipconfig)                                   | Retrieves the current configuration of the tip message box.                                 |
+| [setTipConfig](#settipconfig)                                   | Applies configuration settings to the tip message box.                                      |
+| [setTipVisible](#settipvisible)                                 | Controls the visibility of the tip message box on the screen.                               |
+| [isTipVisible](#istipvisible)                                   | Checks whether the tip message box is currently visible.                                    |
+| [updateTipMessage](#updatetipmessage)                           | Updates the message displayed in the tip message box.                                       |
+| [setPowerByMessageVisible](#setpowerbymessagevisible)           | Sets the visibility of the `Powered by Dynamsoft` message.                                  |
+| [isPowerByMessageVisible](#ispowerbymessagevisible)             | Checks if the `Powered by Dynamsoft` message is currently visible.                          |
 
 ## createInstance
 
