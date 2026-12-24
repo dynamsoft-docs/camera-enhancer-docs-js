@@ -43,7 +43,7 @@ To use the SDK, we first add the following packages:
 
 1. `dynamsoft-camera-enhancer`: Required, it provides the camera related functionalities used in this guide.
 2. `dynamsoft-core`: Required, it includes basic classes, interfaces, and enumerations that are shared between all Dynamsoft SDKs.
-3. `dynamsoft-license`: Optional, if you wish to utilize advanced features such as auto-zoom, enhanced focus, and tap-to-focus, you will need it.
+3. `dynamsoft-license`: Required for the samples in this guide, which call `initLicense()`, and for advanced features such as auto-zoom, enhanced focus, and tap-to-focus.
 
 ### Use a CDN
 
