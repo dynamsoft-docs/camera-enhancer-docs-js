@@ -1025,7 +1025,7 @@ if (cameraEnhancer.getCapabilities().focusMode.find(mode => mode.localeCompare('
 > Use [getCapabilities()](#getcapabilities) to inspect the distance range.
 >
 > ```javascript
-> cameraEnhancer.getCapabilities().focusDistance; > //{max: 1024, min: 0, step: 10}
+> cameraEnhancer.getCapabilities().focusDistance; //{max: 1024, min: 0, step: 10}
 > ```
 >
 > NOTE: If the set distance is between two allowed values, it will be rounded to the nearest value.
@@ -1160,7 +1160,7 @@ cameraEnhancer.setZoom({
 Enables automatic torch control. The camera monitors image brightness and turns on the torch when the image is too dark.
 
 ```typescript
-turnAutoTorch(): void;
+turnAutoTorch(): Promise<void>;
 ```
 
 **Parameters**

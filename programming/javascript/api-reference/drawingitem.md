@@ -125,7 +125,7 @@ None.
 Unbinds a listener for a specific event.
 
 ```typescript
-off(eventName: string, listener(event: DrawingItemEvent): void): void;
+off(eventName: string, listener: (event: DrawingItemEvent) => void): void;
 ```
 
 **Parameters**

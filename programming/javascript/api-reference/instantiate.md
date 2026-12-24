@@ -107,7 +107,7 @@ let flag = cameraEnhancer.disposed;
 Event triggered when the running environment is not ideal. 
 
 ```typescript
-static onWarning: (warning: Warning) => {};
+static onWarning: (warning: Warning) => void;
 ```
 
 In this version, it may get triggered in two scenarios:

@@ -488,7 +488,7 @@ cameraEnhancer.setImageFetchInterval(200);
 Sets the maximum number of images that can be buffered at any time.
 
 ```typescript
-setMaxImageCount: (count: number) void;
+setMaxImageCount(count: number): void;
 ```
 
 **Parameters**

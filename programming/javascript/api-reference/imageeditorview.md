@@ -56,8 +56,10 @@ or
 <div id="enhancerUIContainer" style="width:1280px;height:720px;background:#ddd;" >
 </div>
 <script>
-    // Create 'ImageEditorView' instance and pass an element as its UI.
-    let imageEditorView = await Dynamsoft.DCE.ImageEditorView.createInstance(document.getElementById("enhancerUIContainer"));
+    (async () => {
+        // Create 'ImageEditorView' instance and pass an element as its UI.
+        let imageEditorView = await Dynamsoft.DCE.ImageEditorView.createInstance(document.getElementById("enhancerUIContainer"));
+    })();
 </script>
 ```
 
@@ -145,7 +147,7 @@ A promise that resolves once the new UI has been successfully loaded. It does no
 
 **Code Snippet**
 
-```javascript
+```html
 <div id="enhancerUIContainer" style="width: 100vw; height:70vh"></div>
 <script>
     (async () => {

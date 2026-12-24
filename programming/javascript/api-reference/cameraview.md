@@ -83,8 +83,10 @@ or
 	<div class="dce-video-container" style="position:absolute;left:0;top:0;width:100%;height:100%;"></div>
 </div>
 <script>
-    // Provide the predefined UI structure for the camera view in an `HTMLDivElement`.
-    let view = await Dynamsoft.DCE.CameraView.createInstance(document.getElementById("div-ui-container"));
+    (async () => {
+        // Provide the predefined UI structure for the camera view in an `HTMLDivElement`.
+        let view = await Dynamsoft.DCE.CameraView.createInstance(document.getElementById("div-ui-container"));
+    })();
 </script>
 ```
 
@@ -243,7 +245,7 @@ retrievedDrawingLayer = cameraView.getDrawingLayer(layerId);
 
 ## getAllDrawingLayers
 
-Returns an array of all `DrawingLayer` objects managed by this `DrawingLayerManager`.
+Returns an array of all `DrawingLayer` objects managed by this `CameraView` instance.
 
 ```typescript
 getAllDrawingLayers(): Array<DrawingLayer>;

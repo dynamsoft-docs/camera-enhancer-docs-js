@@ -80,12 +80,14 @@ The following shows a few ways to download the SDK.
 
   ```cmd
   yarn add dynamsoft-camera-enhancer
+  yarn add dynamsoft-license
   ```
 
 - npm
 
   ```cmd
   npm install dynamsoft-camera-enhancer --save
+  npm install dynamsoft-license --save
   ```
 
 > Note: Upon installation of `dynamsoft-camera-enhancer`, a compatible version of `dynamsoft-core` will be automatically installed if not installed already.
@@ -94,6 +96,7 @@ Depending on how you downloaded the SDK and where you put it, you can typically 
 
 ```html
 <script src="./node_modules/dynamsoft-core/dist/core.js"></script>
+<script src="./node_modules/dynamsoft-license/dist/license.js"></script>
 <script src="./node_modules/dynamsoft-camera-enhancer/dist/dce.js"></script>
 ```
 

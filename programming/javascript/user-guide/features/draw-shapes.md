@@ -144,12 +144,12 @@ The following shows how to do the different settings with the method [`setDefaul
 
 ```javascript
 // The following code assumes we have defined 3 different DrawingStyles with IDs 100, 101 and 102.
-// Use DrawingLayer 100 for everything
+// Use DrawingStyle 100 for everything
 drawingLayer.setDefaultStyle(100);
-// Use DrawingLayer 101 for all selected drawingStyles.
-drawingLayer.setDefaultStyle(101, "selected");
-// Use DrawingLayer 102 for selected "rect"s
-drawingLayer.setDefaultStyle(102, "selected", "rect");
+// Use DrawingStyle 101 for all selected DrawingItems.
+drawingLayer.setDefaultStyle(101, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED);
+// Use DrawingStyle 102 for selected "rect"s
+drawingLayer.setDefaultStyle(102, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED, Dynamsoft.DCE.EnumDrawingItemMediaType.DIMT_RECTANGLE);
 ```
 
 ## Try it out
