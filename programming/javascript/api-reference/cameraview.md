@@ -25,6 +25,7 @@ permalink: /programming/javascript/api-reference/cameraview.html
 | [getAllDrawingLayers](#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
 | [clearUserDefinedDrawingLayers](#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                             |
 | [deleteUserDefinedDrawingLayer](#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
+| [getSelectedDrawingItems](#getSelectedDrawingItems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
 | [clearAllInnerDrawingItems](#clearAllInnerDrawingItems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
 | [getVideoElement](#getVideoElement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
 | [setVideoFit](#setVideoFit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
@@ -307,6 +308,28 @@ None.
 
 ```javascript
 cameraView.deleteUserDefinedDrawingLayer(DrawingLayerId);
+```
+
+## getSelectedDrawingItems
+
+Returns an array of all selected DrawingItem instances across different layers.
+
+```typescript
+getSelectedDrawingItems(): Array<DrawingItem>;
+```
+
+**Parameters**
+
+None.
+
+**Return value**
+
+An array of `DrawingItem` objects.
+
+**Code Snippet**
+
+```javascript
+let drawingItems = cameraView.getSelectedDrawingItems();
 ```
 
 ## clearAllInnerDrawingItems

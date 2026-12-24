@@ -126,6 +126,7 @@ breadcrumbText: API Reference
 | [getAllDrawingLayers](./cameraview.md#getAllDrawingLayers)                     | Returns an array of all `DrawingLayer` objects managed by this instance.                    |
 | [clearUserDefinedDrawingLayers](./cameraview.md#clearUserDefinedDrawingLayers) | Clears all user-defined `DrawingLayer` objects.                                             |
 | [deleteUserDefinedDrawingLayer](./cameraview.md#deleteUserDefinedDrawingLayer) | Deletes a user-defined `DrawingLayer` object by ID.                                         |
+| [getSelectedDrawingItems](./cameraview.md#getSelectedDrawingItems)             | Returns an array of all selected `DrawingItem` instances across different layers.           |
 | [clearAllInnerDrawingItems](./cameraview.md#clearAllInnerDrawingItems)         | Clears all system-defined `DrawingItem` objects while keeping user-defined ones.            |
 | [getVideoElement](./cameraview.md#getVideoElement)                             | Retrieves the `HTMLVideoElement` used for displaying video.                                 |
 | [setVideoFit](./cameraview.md#setVideoFit)                                     | Sets the `object-fit` CSS property of the `HTMLVideoElement`.                               |
@@ -269,6 +270,8 @@ Child classes based on `DrawingItem`
 
 | Name                                                    | Description                                          |
 | ------------------------------------------------------- | ---------------------------------------------------- |
+| `static` [allowBeep](feedback.md#allowbeep)             | Determines whether `beep()` plays a sound.           |
+| `static` [allowVibrate](feedback.md#allowvibrate)       | Determines whether `vibrate()` vibrates the device.  |
 | `static` [beep()](feedback.md#beep)                     | Initiates a beep sound upon invocation.              |
 | `static` [beepSoundSource](feedback.md#beepsoundsource) | Returns or sets the beep's sound source.             |
 | `static` [vibrate()](feedback.md#vibrate)               | Activates device vibration upon invocation.          |

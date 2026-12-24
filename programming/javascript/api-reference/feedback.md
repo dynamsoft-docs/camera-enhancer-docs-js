@@ -16,10 +16,40 @@ The `Feedback` class is designed to facilitate both audio and haptic feedback fu
 
 | Name                                         | Description                                          |
 | -------------------------------------------- | ---------------------------------------------------- |
+| `static` [allowBeep](#allowbeep)             | Determines whether `beep()` plays a sound.           |
+| `static` [allowVibrate](#allowvibrate)       | Determines whether `vibrate()` vibrates the device.  |
 | `static` [beep()](#beep)                     | Initiates a beep sound upon invocation.              |
 | `static` [beepSoundSource](#beepsoundsource) | Returns or sets the beep's sound source.             |
 | `static` [vibrate()](#vibrate)               | Activates device vibration upon invocation.          |
 | `static` [vibrateDuration](#vibrateduration) | Determines the vibration's duration in milliseconds. |
+
+## allowBeep
+
+Determines whether `beep()` plays a sound. The default value is `true`.
+
+```typescript
+static allowBeep: boolean;
+```
+
+**Code Snippet**
+
+```javascript
+Dynamsoft.DCE.Feedback.allowBeep = false;
+```
+
+## allowVibrate
+
+Determines whether `vibrate()` vibrates the device. The default value is `true`.
+
+```typescript
+static allowVibrate: boolean;
+```
+
+**Code Snippet**
+
+```javascript
+Dynamsoft.DCE.Feedback.allowVibrate = false;
+```
 
 ## beep
 
