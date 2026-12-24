@@ -8,7 +8,7 @@ description: Dynamsoft Camera Enhancer JavaScript Edition Documentation Homepage
 
 # Dynamsoft Camera Enhancer JavaScript Edition Documentation
 
-* [Introduction]({{ site.js }})
+* [Introduction]({{ site.introduction }})
 
 <hr>
 DEVELOPMENT
