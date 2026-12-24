@@ -603,8 +603,8 @@ cameraEnhancer.disableEnhancedFeatures(Dynamsoft.DCE.EnumEnhancedFeatures.EF_AUT
 
 Enables one or more enhanced features. 
 
-- The enhanced features require a license, and only take effect when used in conjunction with other functional products under the Dynamsoft Capture Vision（DCV）architecture.
-- `EF_ENHANCED_FOCUS` and `EF_TAP_TO_FOCUS` only works with Chromium-based browsers such as Edge and Chrome on Windows or Android. Other browsers such as Firefox or Safari are not supported. Note that all browsers on iOS (including Chrome) use WebKit as the rendering engine and are not supported.
+- The enhanced features require a license, and only take effect when used in conjunction with other functional products under the Dynamsoft Capture Vision (DCV) architecture.
+- `EF_ENHANCED_FOCUS` and `EF_TAP_TO_FOCUS` only work with Chromium-based browsers such as Edge and Chrome on Windows or Android. Other browsers such as Firefox or Safari are not supported. Note that all browsers on iOS (including Chrome) use WebKit as the rendering engine and are not supported.
 
 ```typescript
 enableEnhancedFeatures(enhancedFeatures: EnumEnhancedFeatures): Promise<void>;
@@ -616,7 +616,7 @@ enableEnhancedFeatures(enhancedFeatures: EnumEnhancedFeatures): Promise<void>;
 
 **Return value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code Snippet**
 
@@ -868,7 +868,7 @@ None.
 
 **Return value**
 
-An object containing the current zoom settings. As present, it contains only the zoom factor.
+An object containing the current zoom settings. At present, it contains only the zoom factor.
 
 **Code Snippet**
 
@@ -1169,7 +1169,7 @@ None.
 
 **Return value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Remarks**
 

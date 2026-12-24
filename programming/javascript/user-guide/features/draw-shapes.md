@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Features - Draw Shapes - Dynamsoft Camera Enhancer JavaSCript User Guide
+title: Features - Draw Shapes - Dynamsoft Camera Enhancer JavaScript User Guide
 description: "Learn how to use Dynamsoft Camera Enhancer JavaScript features with practical setup guidance, workflow tips, and examples for building reliable capture apps."
 keywords: user guide, javascript, js, draw shapes.
 noTitleIndex: true

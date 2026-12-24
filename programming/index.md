@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: Get start on programming - Dynamsoft Camera Enhancer JavaScript Edition
-description: This is the documentation - Get start on programming page of Dynamsoft Camera Enhancer JavaScript Edition.
-keywords:  Camera Enhancer, Get start on programming
+title: Get started with programming - Dynamsoft Camera Enhancer JavaScript Edition
+description: This is the documentation - Get started with programming page of Dynamsoft Camera Enhancer JavaScript Edition.
+keywords:  Camera Enhancer, Get started with programming
 needAutoGenerateSidebar: true
 breadcrumbText: Start Programming
 permalink: /programming/index.html

@@ -33,11 +33,11 @@ The drawing item that is the target of the event.
 
 ## itemClientX
 
-The X coordinate of the item relative to the viewpoint of the browser window..
+The X coordinate of the item relative to the viewport of the browser window.
 
 ## itemClientY
 
-The Y coordinate of the item relative to the viewpoint of the browser window..
+The Y coordinate of the item relative to the viewport of the browser window.
 
 ## itemPageX
 

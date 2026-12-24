@@ -15,7 +15,7 @@ Dynamsoft Camera Enhancer allows your website to easily control the camera in th
 
 With the SDK integrated, your users can open your website in a browser, access their cameras to stream live video and acquire real-time frames for further processing. The SDK also supports simple shape drawing, allowing information to be presented directly on the video stream or over a static image for integrated user interaction.
 
-In this guide, you will learn step by step on how to integrate the Dynamsoft Camera Enhancer SDK into your website.
+In this guide, you will learn step by step how to integrate the Dynamsoft Camera Enhancer SDK into your website.
 
 - [Dynamsoft Camera Enhancer for Your Website](#dynamsoft-camera-enhancer-for-your-website)
   - [Adding the SDK](#adding-the-sdk)
@@ -88,9 +88,9 @@ The following shows a few ways to download the SDK.
   npm install dynamsoft-camera-enhancer --save
   ```
 
-> Note: Upon installation of `dynamsoft-camera-enhancer`, a compatible versions of `dynamsoft-core` will be automatically installed if not installed already.
+> Note: Upon installation of `dynamsoft-camera-enhancer`, a compatible version of `dynamsoft-core` will be automatically installed if not installed already.
 
-Depending on how you downloaded the SDK and where you put it. You can typically add it like this:
+Depending on how you downloaded the SDK and where you put it, you can typically add it like this:
 
 ```html
 <script src="./node_modules/dynamsoft-core/dist/core.js"></script>
@@ -142,7 +142,7 @@ There are two ways to capture image frames with Dynamsoft Camera Enhancer.
   document.body.appendChild(img.toCanvas());
   ```
 
-- Start a capture loop that captures multiple frames at a steady interval into a buffer and then read frames from the buffer. The following code snippet shows how it works:
+- Start a capture loop that captures multiple frames at a steady interval into a buffer and then reads frames from the buffer. The following code snippet shows how it works:
 
   ```javascript
   // Capture an image frame every 2 seconds and subsequently append it to the buffer.
@@ -217,7 +217,7 @@ Alternatively, `CameraView.createInstance()` accepts an `HTMLElement` directly. 
 
 Let's see the following example.
 
-**Practise: customize base on `dce.ui.html`**
+**Practice: customize based on `dce.ui.html`**
 
 Start by opening dce.ui.html in your editor to review its content. You can copy several elements from this file.
 
@@ -315,7 +315,7 @@ If you don't have a ready-to-use web server but have a package manager like *npm
 
 ### Why can't I use my camera?
 
-If you open the web page as `http://` , the camera may not work and you see a warnings or an error in the browser console. This is usually because the API [getUserMedia](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) requires HTTPS to access the camera.
+If you open the web page as `http://`, the camera may not work and you see a warning or an error in the browser console. This is usually because the API [getUserMedia](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) requires HTTPS to access the camera.
 
 To make sure your web application can access the camera, please configure your web server to support HTTPS. The following links may help.
 
@@ -337,8 +337,8 @@ DCE requires the following features to work:
 
   When deploying your application / website for production, make sure to serve it via a secure HTTPS connection. This is required for two reasons
   
-  * Access to the camera video stream is only granted in a security context. Most browsers impose this restriction.
-  > Some browsers like Chrome may grant the access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and test.
+  * Access to the camera video stream is only granted in a secure context. Most browsers impose this restriction.
+  > Some browsers like Chrome may grant access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and testing.
   
   * Dynamsoft License requires a secure context to work.
 

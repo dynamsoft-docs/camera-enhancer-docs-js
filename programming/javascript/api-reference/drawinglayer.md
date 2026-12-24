@@ -147,7 +147,7 @@ setDefaultStyle(drawingStyleId: number, state?: EnumDrawingItemState, mediaType?
 
 `state`: [Optional] allows the styling to be conditional based on the `DrawingItem`'s current state. 
 
-`mediaType`: [Optional] further refines the application of the style based on the the `DrawingItem`'s type.
+`mediaType`: [Optional] further refines the application of the style based on the `DrawingItem`'s type.
 
 **Return Value**
 

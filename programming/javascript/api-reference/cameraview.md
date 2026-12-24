@@ -57,7 +57,7 @@ static createInstance(defaultUIElement?: HTMLDivElement | string): Promise<Camer
 `defaultUIElement`: [Optional] specifies the UI element or the path to an HTML file containing the UI definition for the `CameraView` instance.
 - If an `HTMLDivElement` is provided, it should either be an empty element where the UI will be dynamically loaded, or contain the predefined UI structure for the camera view.
 - If a string is provided, it should be the path to an HTML file that includes the UI definition. This HTML content will be loaded and used as the camera view's UI.
-- If the parameter is omitted or an empty `HTMLDivElement` is provided without corresponding UI definition, the method will fallback to a default UI definition specified by `defaultUIElementURL` and append it to the provided or newly created `HTMLDivElement`.
+- If the parameter is omitted or an empty `HTMLDivElement` is provided without corresponding UI definition, the method will fall back to a default UI definition specified by `defaultUIElementURL` and append it to the provided or newly created `HTMLDivElement`.
 
 **Return value**
 

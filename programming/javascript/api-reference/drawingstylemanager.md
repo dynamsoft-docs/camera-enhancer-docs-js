@@ -66,7 +66,7 @@ static getDrawingStyle(drawingStyleId: number): DrawingStyle;
 
 **Parameters**
 
-`drawingStyleId`: the unique ID of the `DrawingStyle` to update.
+`drawingStyleId`: the unique ID of the `DrawingStyle` to retrieve.
 
 **Return value**
 

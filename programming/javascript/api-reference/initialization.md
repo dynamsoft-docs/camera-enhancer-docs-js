@@ -60,7 +60,7 @@ static defaultUIElementURL: string;
 > await cameraEnhancer.open(true); 
 > ```
 >
-> Also note that the SDK comes with 3 default UI definitions which takes effect automatically (no need to change `defaultUIElementURL` ):
+> Also note that the SDK comes with 3 default UI definitions which take effect automatically (no need to change `defaultUIElementURL` ):
 >
 > | Definition Name | Notes |
 > | ---             | ----- |
@@ -162,7 +162,7 @@ Besides, the CSS property 'position' of the DIV element must be either 'relative
 A callback which is triggered when the running environment is not ideal. In this version, it may get triggered in two scenarios:
 
 1. If the page is opened from the disk;
-2. The page is hosted in a HTTP site without SSL;
+2. The page is hosted in an HTTP site without SSL;
 
 The following two warnings are returned respectively:
 

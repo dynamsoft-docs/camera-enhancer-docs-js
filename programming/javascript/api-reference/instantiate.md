@@ -113,7 +113,7 @@ static onWarning: (warning: Warning) => {};
 In this version, it may get triggered in two scenarios:
 
 1. If the page is opened from the disk;
-2. The page is hosted in a HTTP site without SSL;
+2. The page is hosted in an HTTP site without SSL;
 
 The following two warnings are returned respectively:
 

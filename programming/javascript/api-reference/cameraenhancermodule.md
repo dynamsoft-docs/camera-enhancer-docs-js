@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: CameraEnhancerModule APIs - Dynamsoft Camera Enhancer JavaScript API
-description: "Learn what the does in Dynamsoft Camera Enhancer JavaScript API, including its purpose, key data, and how it supports capture workflows for modern web."
+description: "Learn what the CameraEnhancerModule class does in Dynamsoft Camera Enhancer JavaScript API, including its purpose, key data, and how it supports capture workflows for modern web."
 keywords: camera enhancer, camera-enhancer module, javascript, js
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
