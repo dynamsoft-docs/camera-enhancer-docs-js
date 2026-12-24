@@ -560,13 +560,12 @@ Sets the pixel format for the images fetched from the camera, which determines t
 
 ```typescript
 setPixelFormat(pixelFormat: EnumImagePixelFormat.IPF_GRAYSCALED
-                | EnumImagePixelFormat.IPF_ABGR_8888
-                | EnumImagePixelFormat.IPF_ARGB_8888): void;
+                | EnumImagePixelFormat.IPF_ABGR_8888): void;
 ```
 
 **Parameters**
 
-`pixelFormat`: the desired pixel format for the images. Supported formats include `IPF_GRAYSCALED`, `IPF_ABGR_8888`, and `IPF_ARGB_8888`.
+`pixelFormat`: the desired pixel format for the images. Supported formats include `IPF_GRAYSCALED` and `IPF_ABGR_8888`.
 
 **Return value**
 
@@ -575,7 +574,7 @@ None.
 **Code Snippet**
 
 ```javascript
-cameraEnhancer.setPixelFormat(Dynamsoft.Core.EnumImagePixelFormat.IPF_ARGB_8888);
+cameraEnhancer.setPixelFormat(Dynamsoft.Core.EnumImagePixelFormat.IPF_ABGR_8888);
 let image = cameraEnhancer.getImage();
 document.body.appendChild(image.toCanvas());
 ```

@@ -11,7 +11,7 @@ permalink: /programming/javascript/api-reference/interface/warning.html
 
 # Warning
 
-`Warning` Region
+`interface` Warning
 
 * id: `number`
 

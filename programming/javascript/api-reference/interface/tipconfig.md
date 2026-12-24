@@ -18,7 +18,7 @@ interface TipConfig {
   topLeftPoint: Point;
   width: number;
   duration: number;
-  coordinateBase: "view" | "image";
+  coordinateBase?: "view" | "image";
 }
 ```
 

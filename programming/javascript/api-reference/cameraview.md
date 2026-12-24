@@ -141,7 +141,7 @@ static defaultUIElementURL: string;
 **Code Snippet**
 
 ```javascript
-Dynamsoft.DCE.CameraView.defaultUIElementURL = 'https://cdn.jsdelivr.net/npm/dynamsoft-camera-enhancer@4.0.1/dist/dce.ui.html';
+Dynamsoft.DCE.CameraView.defaultUIElementURL = 'https://cdn.jsdelivr.net/npm/dynamsoft-camera-enhancer@4.1.1/dist/dce.ui.html';
 let cameraView = await Dynamsoft.DCE.CameraView.createInstance();
 ```
 
@@ -468,7 +468,7 @@ cameraView.setScanRegionMaskStyle({
 Retrieves the current style of the scan region mask. This includes the line width, stroke color, and fill color.
 
 ```typescript
-getScanRegionMaskStyle(): DrawingStyle;
+getScanRegionMaskStyle(): { lineWidth: number, strokeStyle: string, fillStyle: string };
 ```
 
 **Parameters**
@@ -477,7 +477,7 @@ None.
 
 **Return value**
 
-The current `DrawingStyle` of the scan region mask, which includes the line width, stroke color, and fill color.
+An object with the line width, stroke color, and fill color of the scan region mask.
 
 **Code Snippet**
 

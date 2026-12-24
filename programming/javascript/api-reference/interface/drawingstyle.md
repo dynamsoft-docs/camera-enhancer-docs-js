@@ -26,7 +26,7 @@ interface DrawingStyle {
 
 ## fillStyle
 
-The fill color and opacity in rgba format. If not specified, the default is "rgba(245, 236, 73, 0.5)".
+The fill color and opacity in rgba format. If not specified, the default is "rgba(245, 236, 73, 0.3)".
 
 ## fontFamily
 
