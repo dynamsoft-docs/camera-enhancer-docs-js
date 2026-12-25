@@ -142,7 +142,7 @@ We can create a `CameraEnhancer` instance to open and show the video stream on t
 
 ### Capture image frames
 
-There are two ways to capture image frames with Dynamsoft Camera Enhancer.
+There are two ways to capture image frames with Dynamsoft Camera Enhancer. Add the code after `await cameraEnhancer.open()` in the function above, because `cameraEnhancer` is only defined in that function.
 
 - Capture a single latest frame
 
@@ -174,6 +174,8 @@ The other view class ImageEditorView is designed to show a single image. The fol
 ```html
 <div id="imageEditorContainer" style="width:1280px;height:720px;"></div>
 ```
+
+Put the following code after `await cameraEnhancer.open()` too, in place of the capture code, because both declare the variable `img`:
 
 ```javascript
 // The default UI will be used if no parameter is provided to 'ImageEditorView.createInstance()'.
