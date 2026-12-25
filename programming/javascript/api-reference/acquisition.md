@@ -267,7 +267,7 @@ None.
 
 **Return value**
 
-The current pixel format, which could be one of the following: `IPF_GRAYSCALED`, `IPF_ABGR_8888`, and `IPF_ARGB_8888`.
+The current pixel format, which could be one of the following: `IPF_GRAYSCALED` and `IPF_ABGR_8888`.
 
 **Code Snippet**
 
