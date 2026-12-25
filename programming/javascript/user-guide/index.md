@@ -81,6 +81,7 @@ The following shows a few ways to download the SDK.
   ```cmd
   yarn add dynamsoft-camera-enhancer
   yarn add dynamsoft-license
+  yarn add dynamsoft-capture-vision-std@1.4.21
   ```
 
 - npm
@@ -88,9 +89,12 @@ The following shows a few ways to download the SDK.
   ```cmd
   npm install dynamsoft-camera-enhancer --save
   npm install dynamsoft-license --save
+  npm install dynamsoft-capture-vision-std@1.4.21 --save
   ```
 
 > Note: Upon installation of `dynamsoft-camera-enhancer`, a compatible version of `dynamsoft-core` will be automatically installed if not installed already.
+
+The SDK also needs the files of `dynamsoft-capture-vision-std` at run time. By default, it looks for them in a folder with the name `dynamsoft-capture-vision-std@1.4.21`, next to the folders of the other packages. If your folder has another name, set the location as shown below.
 
 Depending on how you downloaded the SDK and where you put it, you can typically add it like this:
 
@@ -98,6 +102,10 @@ Depending on how you downloaded the SDK and where you put it, you can typically 
 <script src="./node_modules/dynamsoft-core/dist/core.js"></script>
 <script src="./node_modules/dynamsoft-license/dist/license.js"></script>
 <script src="./node_modules/dynamsoft-camera-enhancer/dist/dce.js"></script>
+<script>
+  // Folders in node_modules have no version in their names, so set the location of the std files.
+  Dynamsoft.Core.CoreModule.engineResourcePaths.std = "./node_modules/dynamsoft-capture-vision-std/dist/";
+</script>
 ```
 
 Read more on [how to host the SDK](#hosting-the-sdk).
@@ -286,7 +294,7 @@ This concludes the UI customization section. Whether using built-in UIs or custo
 
 ### Step One: Deploy the dist folder
 
-Once you have downloaded the SDK, you can locate the "dist" directory and copy it to your project (usually as part of your website / web application). The following shows some of the files in this directory:
+Once you have downloaded the SDK, you can locate the "dist" directory of each package (`dynamsoft-core`, `dynamsoft-license`, `dynamsoft-camera-enhancer`, and `dynamsoft-capture-vision-std`) and copy it to your project (usually as part of your website / web application). Keep each "dist" directory in a folder with the name of its package. The following shows some of the files in the "dist" directory of `dynamsoft-camera-enhancer`:
 
 - `dce.js` // The main SDK file
 - `dce.mjs` // For using the SDK as a module (`<script type="module">`)
@@ -306,7 +314,11 @@ Now that the SDK is hosted on your server, you can add it accordingly.
 
 ```html
 <script src="https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-core/dist/core.js"></script>
+<script src="https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-license/dist/license.js"></script>
 <script src="https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-camera-enhancer/dist/dce.js"></script>
+<script>
+  Dynamsoft.Core.CoreModule.engineResourcePaths.std = "https://www.yourwebsite.com/PATH-TO-THE-SDK/dynamsoft-capture-vision-std/dist/";
+</script>
 ```
 
 ## FAQ
