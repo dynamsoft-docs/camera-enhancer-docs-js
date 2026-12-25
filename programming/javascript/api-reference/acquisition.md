@@ -644,7 +644,8 @@ singleFrameMode: "disabled" | "camera" | "image";
 
 ```javascript
 (async () => {
-    let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance();
+    let cameraView = await Dynamsoft.DCE.CameraView.createInstance();
+    let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView);
     cameraEnhancer.on('singleFrameAcquired', frameData => {
         document.body.appendChild(frameData.toCanvas());
     });
