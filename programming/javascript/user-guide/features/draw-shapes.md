@@ -148,13 +148,13 @@ For each **DrawingLayer**, `DrawingStyles` can be used in three ways
 The following shows how to do the different settings with the method [`setDefaultStyle`](../../api-reference/drawinglayer.md#setdefaultstyle):
 
 ```javascript
-// The following code assumes we have defined 3 different DrawingStyles with IDs 100, 101 and 102.
-// Use DrawingStyle 100 for everything
-drawingLayer.setDefaultStyle(100);
-// Use DrawingStyle 101 for all selected DrawingItems.
-drawingLayer.setDefaultStyle(101, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED);
-// Use DrawingStyle 102 for selected "rect"s
-drawingLayer.setDefaultStyle(102, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED, Dynamsoft.DCE.EnumDrawingItemMediaType.DIMT_RECTANGLE);
+// The following code assumes we have defined 3 different DrawingStyles with IDs 1024, 1025 and 1026.
+// Use DrawingStyle 1024 for everything
+drawingLayer.setDefaultStyle(1024);
+// Use DrawingStyle 1025 for all selected DrawingItems.
+drawingLayer.setDefaultStyle(1025, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED);
+// Use DrawingStyle 1026 for selected "rect"s
+drawingLayer.setDefaultStyle(1026, Dynamsoft.DCE.EnumDrawingItemState.DIS_SELECTED, Dynamsoft.DCE.EnumDrawingItemMediaType.DIMT_RECTANGLE);
 ```
 
 ## Try it out
