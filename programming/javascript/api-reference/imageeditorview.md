@@ -242,7 +242,7 @@ The `DrawingLayer` object specified by its unique identifier (ID) or `null`.
 **Code Snippet**
 
 ```javascript
-retrievedDrawingLayer = imageEditorView.getDrawingLayer(layerId);
+let retrievedDrawingLayer = imageEditorView.getDrawingLayer(layerId);
 ```
 
 ## getAllDrawingLayers
@@ -264,7 +264,7 @@ An array of all `DrawingLayer` objects.
 **Code Snippet**
 
 ```javascript
-DrawingLayers = imageEditorView.getAllDrawingLayers();
+let DrawingLayers = imageEditorView.getAllDrawingLayers();
 ```
 
 ## clearUserDefinedDrawingLayers
