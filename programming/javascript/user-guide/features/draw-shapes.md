@@ -81,7 +81,11 @@ let img = new Dynamsoft.DCE.DrawingItem.ImageDrawingItem(document.getElementById
 
 > NOTE:
 >
-> `document.getElementById('testIMG')` is an image on the page defined in an `HTMLImageElement`.
+> `document.getElementById('testIMG')` is an image on the page defined in an `HTMLImageElement`. Add this image to the `<body>` of the page. Without it, `ImageDrawingItem` throws the error "Invalid 'image'".
+>
+> ```html
+> <img hidden id="testIMG" alt="Test image" src="PATH-TO-YOUR-IMAGE" />
+> ```
 
 ## Draw these DrawingItems
 
