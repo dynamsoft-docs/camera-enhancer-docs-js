@@ -299,7 +299,7 @@ This concludes the UI customization section. Whether using built-in UIs or custo
 Once you have downloaded the SDK, you can locate the "dist" directory of each package (`dynamsoft-core`, `dynamsoft-license`, `dynamsoft-camera-enhancer`, and `dynamsoft-capture-vision-std`) and copy it to your project (usually as part of your website / web application). Keep each "dist" directory in a folder with the name of its package. The following shows some of the files in the "dist" directory of `dynamsoft-camera-enhancer`:
 
 - `dce.js` // The main SDK file
-- `dce.mjs` // For using the SDK as a module (`<script type="module">`)
+- `dce.mjs` // For using the SDK as a module (`<script type="module">`). It imports `dynamsoft-core` by name, so a page without a bundler needs an import map that points to `core.mjs`
 - `dce.ui.html` // Defines the default cameraEnhancer UI
 
 ### Step Two: Configure the Server

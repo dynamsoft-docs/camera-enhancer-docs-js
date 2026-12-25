@@ -655,6 +655,8 @@ singleFrameMode: "disabled" | "camera" | "image";
 ```
 
 > As shown in the code snippet above, `singleFrameMode` should be set before calling `open()`.
+>
+> Call `open()` in response to a user action, such as a click on a button. Otherwise, the browser does not show the file picker.
 
 <!--
 ## stopFetching

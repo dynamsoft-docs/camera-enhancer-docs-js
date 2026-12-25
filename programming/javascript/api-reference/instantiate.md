@@ -30,6 +30,8 @@ static createInstance(cameraView?: CameraView): Promise<CameraEnhancer>;
 
 `cameraView`: [Optional] specifies a `CameraView` instance to be used by the `CameraEnhancer` instance.
 
+> In `dynamsoft-camera-enhancer` 4.1.1, `open()` throws an error if the instance has no `CameraView`, although the camera opens. `dynamsoft-barcode-reader-bundle` 11.6.6000 does not have this limit.
+
 **Return value**
 
 A promise that resolves with the initialized `CameraEnhancer` instance.
